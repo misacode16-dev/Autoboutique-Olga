@@ -6234,7 +6234,7 @@
 {
   "slug": "barra-luz-policial-rojo-azul-30cm-ventosa-80-led",
   "name": "Barra de Luz Policial Rojo y Azul 30 cm con Ventosa - 80 LED",
-  "category": "luces-led-autos",
+  "category": "luces-Policiales",
   "price": 80,
   "oldPrice": 120,
   "image": [
@@ -6272,7 +6272,7 @@
 {
   "slug": "barra-luz-policial-rojo-azul-50cm-ventosa-interruptor",
   "name": "Barra de Luz Policial Rojo y Azul 50 cm con Ventosas e Interruptor",
-  "category": "luces-led-autos",
+  "category": "luces-Policiales",
   "price": 110,
   "oldPrice": 150,
   "image": [
@@ -6310,7 +6310,7 @@
 {
   "slug": "mini-barra-led-para-carro-9-led-ventosa",
   "name": "Mini Barra Led para carro de Alta Potencia 9 LED con Ventosa",
-  "category": "luces-led-autos",
+  "category": "luces-Policiales",
   "price": 40,
   "oldPrice": 80,
   "image": [
@@ -6343,7 +6343,7 @@
 {
   "slug": "barra-led-para-auto-luz-flash-safari-12-leds-conexion-cigarrera",
   "name": "Barra Led para Auto Luz Flash Safari 12 LEDs - Conexión Directa a la Cigarrera, Rojo y Azul",
-  "category": "luces-led-autos",
+  "category": "luces-Policiales",
   "price": 48,
   "oldPrice": 90,
   "image": [
@@ -6403,7 +6403,7 @@
 {
   "slug": "pantalla-7-dvr-2-camaras-inalambricas-hd-1080p",
   "name": "Pantalla LED 7\" con DVR y 2 Cámaras Inalámbricas HD 1080P para Camión",
-  "category": "camaras-para-camiones",
+  "category": "camaras-de-retroceso-para-camion",
   "price": 380,
   "oldPrice": 420,
   "image": [
@@ -6444,7 +6444,7 @@
 {
   "slug": "camara-retroceso-camion-weyda-ahd-1080p",
   "name": "Cámara de Retroceso para Camión AHD 1080P Weyda - Pantalla 7\"",
-  "category": "camaras-de-retroceso",
+  "category": "camaras-de-retroceso-para-camion",
   "price": 280,
   "oldPrice": 320,
   "image": [
@@ -6491,7 +6491,7 @@
 {
   "slug": "sistema-monitoreo-panoramico-360-4-camaras-camion-furgon",
   "name": "Sistema de Monitoreo Panorámico 360° AHD para Camión y Furgón - 4 Cámaras",
-  "category": "camaras-de-retroceso",
+  "category": "camaras-de-retroceso-para-camion",
   "price": 450,
   "oldPrice": 490,
   "image": [
@@ -7601,7 +7601,7 @@
   "slug": "faro-auxiliar-led-7-force-autorus-90w-8000lm",
   "name": "Faro Auxiliar LED 7\" Force Autorus 90W 8000LM - 3 Versiones para Camioneta, 4x4 y Camión",
   "seoTitle": "Faro Auxiliar LED 7\" Force Autorus 90W 8000LM",
-  "category": "faros-auxiliares-led",
+  "category": "Neblineros-para-camionetas",
   "price": 0,
   "oldPrice": 0,
   "image": [
@@ -7726,7 +7726,7 @@
   "slug": "faro-auxiliar-led-7-autorus-rgb-10000lm",
   "name": "Faro Auxiliar LED 7\" Autorus RGB 10000LM con DRL Multicolor - Blanco o Amarillo",
   "seoTitle": "Faro Auxiliar LED 7\" Autorus RGB 10000LM",
-  "category": "faros-auxiliares-led",
+  "category": "Neblineros-para-camionetas",
   "price": 0,
   "oldPrice": 0,
   "image": [
@@ -7827,7 +7827,7 @@
   "slug": "faro-auxiliar-led-7-autorus-halo-drl-ambar-90w-10000lm",
   "name": "Faro Auxiliar LED 7\" Autorus Halo con DRL Ámbar - 90W 10000LM",
   "seoTitle": "Faro Auxiliar LED 7\" Autorus Halo 90W 10000LM",
-  "category": "faros-auxiliares-led",
+  "category": "Neblineros-para-camionetas",
   "price": 0,
   "oldPrice": 0,
   "image": [
@@ -7888,7 +7888,7 @@
   "slug": "faro-auxiliar-led-5-autorus-halo-drl-ambar-60w-7000lm",
   "name": "Faro Auxiliar LED 5\" Autorus Halo con DRL Ámbar - 60W 7000LM",
   "seoTitle": "Faro Auxiliar LED 5\" Autorus Halo 60W 7000LM",
-  "category": "faros-auxiliares-led",
+  "category": "Neblineros-para-camionetas",
   "price": 0,
   "oldPrice": 0,
   "image": [
