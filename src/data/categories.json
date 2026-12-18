@@ -31,5 +31,7 @@
   { "slug": "focos-led-h7-para-auto", "name": "Focos LED H7 para Autos"},
   { "slug": "Neblineros-para-camionetas", "name": "Neblineros para Camionetas"},
   { "slug": "sensores-de-retroceso", "name": "Sensores de Retroceso para Auto"},
-  { "slug": "gps-para-autos", "name": "GPS para Autos"}
+  { "slug": "gps-para-autos", "name": "GPS para Autos"},
+  { "slug": "faros-led", "name": "Faros LED para Autos"},
+  { "slug": "cobertores-para-moto", "name": "Cobertores para Moto"}
 ]
