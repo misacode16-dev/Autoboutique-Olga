@@ -1354,9 +1354,9 @@
 
 
 {
-  "slug": "kit-parlantes-musway-mc6-2c-6-5-para-carro",
-  "name": "Kit de Parlantes Musway MC6.2C 6.5 Pulgadas para Carro - Agudos Suaves y Graves Contundentes (100W RMS)",
-  "seoTitle": "Kit de Parlantes Musway MC6.2C 6.5\"",
+  "slug": "kit-parlantes-musway-mc-6-2c-6-5-para-carro",
+  "name": "Kit de Parlantes Musway MC 6.2C 6.5 Pulgadas para Carro - Agudos Suaves y Graves Contundentes (100W RMS)",
+  "seoTitle": "Kit de Parlantes Musway MC 6.2C 6.5\"",
   "category": "componentes",
   "price": 300,
   "oldPrice": 340,
@@ -5650,6 +5650,67 @@
 
 
 
+{
+  "slug": "alarma-oem-genius-g3002-link-control-original-panico-sensor-impacto",
+  "name": "Alarma OEM Genius G3002 LINK para Control Original - Pánico, Ubicador, Sensor de Impacto y Sirena 20W",
+  "seoTitle": "Alarma Genius G3002 LINK para Control Original",
+  "category": "alarma-genius",
+  "price": 0,
+  "oldPrice": 0,
+  "image": [
+    "/alarmas/genius/g3000-2link/modulo-y-sirena-alarma.webp",
+    "/alarmas/genius/g3000-2link/caja-alarma-genius-3002.webp",
+    "/alarmas/genius/g3000-2link/manual-y-ramal-alarma.webp"
+  ],
+  "images": [
+    "/alarmas/genius/g3000-2link/modulo-y-sirena-alarma-mini.webp",
+    "/alarmas/genius/g3000-2link/caja-alarma-genius-3002-mini.webp",
+    "/alarmas/genius/g3000-2link/manual-y-ramal-alarma-mini.webp"
+  ],
+  "productDetails": "Esta alarma OEM Genius G3002 LINK usa el control remoto original de tu vehículo, así que armas y desarmas la alarma con el mismo control con el que abres y cierras tu auto, sin cargar nada más. Su módulo con microprocesador puede aprender hasta 4 controles originales. Desde el control puedes activar el pánico si te sientes en peligro y usar la función ubicador (car finder) para encontrar tu auto en un estacionamiento grande. El sensor de impacto externo avisa primero con un preaviso antes de sonar la alarma completa, y puedes desactivar ese preaviso desde el control. La sirena electrónica de 6 tonos y 20W hace que se escuche fuerte, y también puedes armar y desarmar en silencio. Se puede programar para que se arme sola, cierre los seguros eléctricos al armarse y los abra o cierre con el encendido; y si la desarmas sin querer, se vuelve a armar sola. Incluye modo valet para dejar el auto en un taller, un canal para abrir el baúl eléctrico y otro canal programable para módulos opcionales. Funciona a 12V y es compatible con vehículos con seguros eléctricos que se manejan con el control original. Importante: no incluye control remoto, porque usa el original de tu auto. Viene con el módulo programable, sensor de impacto, arnés con portafusible, sirena, LED indicador para el tablero, botón valet, relay, pulsador de baúl o capó y manual de usuario e instalación.",
+  "productDescription": "Alarma OEM Genius G3002 LINK para control original, con pánico, ubicador de auto, sensor de impacto con preaviso y sirena de 20W. 12V. Aprende hasta 4 controles.",
+  "stock": true,
+  "marca": "Genius",
+  "sku": "G3002LINK",
+  "filtros": [
+    {
+      "brand": "Genius",
+      "model": "G3002 LINK"
+    }
+  ],
+  "specs": [
+    {
+      "label": "Modelo y voltaje",
+      "value": "Genius G3002 LINK (OEM, serie TRFX), 12V"
+    },
+    {
+      "label": "Controles",
+      "value": "Usa el control original del vehículo, aprende hasta 4 controles"
+    },
+    {
+      "label": "Funciones desde el control",
+      "value": "Pánico, ubicador de auto (car finder), armado y desarmado silencioso, canal para baúl eléctrico"
+    },
+    {
+      "label": "Protección",
+      "value": "Sensor de impacto con preaviso, sirena electrónica de 6 tonos y 20W"
+    },
+    {
+      "label": "Incluye",
+      "value": "Módulo programable, sensor de impacto, arnés con portafusible, sirena, LED de tablero, botón valet, relay, pulsador de baúl o capó y manual"
+    }
+  ],
+  "features": [
+    "Usa el control original de tu auto y aprende hasta 4 controles",
+    "Pánico y ubicador de auto (car finder) desde el control",
+    "Sensor de impacto con preaviso y sirena electrónica de 6 tonos y 20W",
+    "Armado automático programable, modo valet y canal para abrir el baúl eléctrico"
+  ]
+},
+
+
+
+
 
 
 {
@@ -5660,12 +5721,12 @@
   "price": 180,
   "oldPrice": 220,
   "image": [
-    "/alarmas/sgf/alarma-sgf.webp",
-    "/alarmas/sgf/modulo-alarma-sgf.webp"
+    "/alarmas/sgf/3001/alarma-sgf.webp",
+    "/alarmas/sgf/3001/modulo-alarma-sgf.webp"
   ],
   "images": [
-    "/alarmas/sgf/alarma-sgf-mini.webp",
-    "/alarmas/sgf/modulo-alarma-sgf-mini.webp"
+    "/alarmas/sgf/3001/alarma-sgf-mini.webp",
+    "/alarmas/sgf/3001/modulo-alarma-sgf-mini.webp"
   ],
   "productDetails": "La gran ventaja de esta alarma SGF 3001 es que se integra directamente al control original de fábrica de tu carro, así que no necesitas cargar un control adicional ni acostumbrarte a uno nuevo: sigues usando la misma llave o control que ya conoces, pero ahora con protección extra de alarma. Tiene un sistema de detección de golpes con preaviso, que distingue entre un roce leve y un intento real de robo o vandalismo antes de activar la sirena completa de 6 sonidos, lo suficientemente fuerte para alertar y ahuyentar a cualquier intruso. Cuenta con protección contra el corte del motor (para que no puedan arrancarlo sin autorización) y un sistema de código que cambia cada vez que usas el control, dificultando que alguien clone o copie la señal para robar tu carro. También ayuda a proteger contra situaciones de robo con violencia. Es la opción ideal si quieres máxima seguridad sin cambiar la forma en que ya usas tu carro.",
   "productDescription": "Alarma SGF 3001 premium para tu auto, se integra a tu control original de fábrica. Sensor de golpe con preaviso, sirena de 6 sonidos, y código de seguridad que cambia cada vez.",
@@ -5709,7 +5770,61 @@
 },
 
 
-
+{
+  "slug": "alarma-integrada-sgf-ultra-3000-control-original-sensor-impacto-trabagas",
+  "name": "Alarma Integrada SGF Ultra 3000 para Controles Originales - Sensor de Impacto, Sirena y Función Trabagas 12V",
+  "seoTitle": "Alarma Integrada SGF Ultra 3000 para Control Original",
+  "category": "alarma-sgf",
+  "price": 0,
+  "oldPrice": 0,
+  "image": [
+    "/alarmas/sgf/ultra-3000/caja-mas-control-de-alarma.webp",
+    "/alarmas/sgf/ultra-3000/ramal-y-accesorios-de-alarma.webp"
+  ],
+  "images": [
+    "/alarmas/sgf/ultra-3000/caja-mas-control-de-alarma-mini.webp",
+    "/alarmas/sgf/ultra-3000/ramal-y-accesorios-de-alarma-mini.webp"
+  ],
+  "productDetails": "Esta alarma integrada SGF Ultra 3000 se configura con los controles originales de tu auto, los mismos que ya usas para abrir y cerrar, así que armas y desarmas la alarma sin cargar otro llavero. Además, incluye 1 control remoto. Si alguien abre una puerta o golpea tu vehículo, suena la sirena para avisarte y ahuyentar al intruso, y al armarla las luces chicas destellan de forma intermitente para que sepas que quedó activada. Tiene cierre centralizado de puertas, armado automático (para que se active sola si te olvidas, en vehículos compatibles) y modo valet para dejar tu auto en un taller sin que la alarma suene. También incluye la función trabagas, que bloquea el encendido o se activa al abrirse una puerta, en vehículos compatibles. Funciona a 12V, es un equipo homologado y trae kit de instalación y accesorios. Antes de comprar, confirma que tu auto tenga control remoto original con seguros eléctricos, porque esta alarma trabaja con ese control.",
+  "productDescription": "Alarma integrada SGF Ultra 3000 para controles originales, con sirena, sensor de impacto, cierre centralizado y función trabagas. 12V, incluye 1 control y kit de instalación.",
+  "stock": true,
+  "marca": "SGF",
+  "sku": "ULTRA3000",
+  "filtros": [
+    {
+      "brand": "SGF",
+      "model": "Ultra 3000"
+    }
+  ],
+  "specs": [
+    {
+      "label": "Modelo y voltaje",
+      "value": "SGF Ultra 3000 (OEM), 12V DC"
+    },
+    {
+      "label": "Protección",
+      "value": "Sirena, sonido por apertura de puertas y por impacto"
+    },
+    {
+      "label": "Funciones",
+      "value": "Cierre centralizado, armado automático, modo valet, luces chicas intermitentes"
+    },
+    {
+      "label": "Trabagas",
+      "value": "Bloqueo de encendido o por apertura de puerta (solo vehículos compatibles)"
+    },
+    {
+      "label": "Incluye",
+      "value": "1 control remoto, kit de instalación y accesorios"
+    }
+  ],
+  "features": [
+    "Se configura con los controles originales de tu auto, sin llaveros extra",
+    "Sirena que suena si abren una puerta o golpean tu auto, con luces chicas intermitentes",
+    "Cierre centralizado, armado automático y modo valet para dejar el auto en un taller",
+    "Función trabagas para bloquear el encendido (vehículos compatibles) y kit de instalación incluido"
+  ]
+},
 
 
 
