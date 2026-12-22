@@ -403,7 +403,7 @@ export function generateCategorySchemas(category, categoryProducts) {
     itemListElement: categoryProducts.map((p, i) => ({
       "@type": "ListItem",
       position: i + 1,
-      url: `${DOMAIN}/tienda/${p.slug}`,
+      url: `${DOMAIN}/tienda/${p.slug}/`,
       ...(p.name && { name: p.name }),
     })),
   };
