@@ -16,7 +16,7 @@ const hasVariants = Array.isArray(product.variants) && product.variants.length >
   data-price={price}
   data-filtros={JSON.stringify(product.filtros ?? [])}
 >
-  <a href={`/tienda/${slug}`} class="block">
+  <a href={`/tienda/${slug}/`} class="block">
     <div class="w-full h-[170px] flex items-center justify-center mb-3">
       <img src={cover} alt={name} loading="lazy" class="max-w-full max-h-full object-contain" />
     </div>
@@ -26,7 +26,7 @@ const hasVariants = Array.isArray(product.variants) && product.variants.length >
     <span class="text-[0.78rem] text-[#777] mb-1">{categoryName}</span>
   )}
 
-  <a href={`/tienda/${slug}`} class="text-[0.92rem] font-bold text-[#111111] leading-[1.35] mb-2.5 h-[2.7em] overflow-hidden line-clamp-2 hover:text-[#ff5b00] transition-colors">
+  <a href={`/tienda/${slug}/`} class="text-[0.92rem] font-bold text-[#111111] leading-[1.35] mb-2.5 h-[2.7em] overflow-hidden line-clamp-2 hover:text-[#ff5b00] transition-colors">
     {name}
   </a>
 
@@ -43,7 +43,7 @@ const hasVariants = Array.isArray(product.variants) && product.variants.length >
 
   {hasVariants ? (
     <a
-      href={`/tienda/${slug}`}
+      href={`/tienda/${slug}/`}
       class="mt-auto pt-3 flex items-center justify-center gap-2 bg-[#111111] text-white text-sm font-semibold py-2 rounded-md hover:brightness-125 transition-all"
     >
       Ver opciones

@@ -126,7 +126,7 @@ export function getLocalBusinessSchema() {
     "@id": `${DOMAIN}/#localbusiness`,
     name: BUSINESS.name,
     description: "Tienda especializada en accesorios y repuestos para autos y camionetas en Lima, Perú. Vendemos alarmas, autoradios, parlantes, amplificadores, focos LED, cámaras de retroceso, cierre centralizado y sistemas de seguridad vehicular de marcas como JBL, Pioneer, Kenwood, Autorus y Genius. Envíos a Lima Metropolitana y despachos a todo el Perú.",
-    url: DOMAIN,
+    url: `${DOMAIN}/`,
     telephone: BUSINESS.telephone,
     // ...(BUSINESS.email && { email: BUSINESS.email }),
 
@@ -173,7 +173,7 @@ export function getWebSiteSchema() {
     "@type": "WebSite",
     "@id": `${DOMAIN}/#website`,
     name: BUSINESS.name,
-    url: DOMAIN,
+    url: `${DOMAIN}/`,
     inLanguage: "es-PE",
     description: "Catálogo online de accesorios y repuestos para autos en Perú. Compra alarmas, autoradios, parlantes, focos LED y sistemas de seguridad para tu carro o camioneta con envío a Lima y provincias.",
     publisher: ref(`${DOMAIN}/#localbusiness`),
@@ -193,7 +193,7 @@ export function getHomePageSchema() {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": `${DOMAIN}/#webpage`,
-    url: DOMAIN,
+    url: `${DOMAIN}/`,
     name: BUSINESS.name,
     description: "Accesorios y repuestos para autos en Perú: alarmas, autoradios, parlantes, focos LED, cámaras de retroceso y sistemas de seguridad. Envíos a Lima y provincias.",
     inLanguage: "es-PE",
@@ -229,7 +229,7 @@ export function generateProductSchemas(product, categoryName) {
     variants,
   } = product;
 
-  const url = `${DOMAIN}/tienda/${slug}`;
+  const url = `${DOMAIN}/tienda/${slug}/`;
   const hasVariants = Array.isArray(variants) && variants.length > 1;
 
   // Imágenes del producto "padre" (que reflejan la primera variante cuando
@@ -251,7 +251,7 @@ const productImages = getAllFullImages(product).map(toAbsolute).filter(Boolean);
   let productOrGroupSchema;
 
   if (hasVariants) {
-    const groupId = `${url}/#productgroup`;
+    const groupId = `${url}#productgroup`;
 
     // Cada variante = un Product con su propio sku/imágenes/precio, anidado
     // dentro de hasVariant (patrón exacto documentado por Google, no como
@@ -262,13 +262,13 @@ const productImages = getAllFullImages(product).map(toAbsolute).filter(Boolean);
 
       return {
         "@type": "Product",
-        "@id": `${url}/#product-${v.id}`,
+        "@id": `${url}#product-${v.id}`,
         name: `${name} - ${v.label}`,
         sku: v.sku,
         ...(variantImages.length > 0 && { image: variantImages }),
         offers: {
           "@type": "Offer",
-          "@id": `${url}/#offer-${v.id}`,
+          "@id": `${url}#offer-${v.id}`,
           url,
           priceCurrency: "PEN",
           ...(variantPrice !== null && { price: variantPrice }),
@@ -305,7 +305,7 @@ const productImages = getAllFullImages(product).map(toAbsolute).filter(Boolean);
     productOrGroupSchema = {
       "@context": "https://schema.org",
       "@type": "Product",
-      "@id": `${url}/#product`,
+      "@id": `${url}#product`,
       name,
       description: productDescription,
       ...(productImages.length > 0 && { image: productImages }),
@@ -314,7 +314,7 @@ const productImages = getAllFullImages(product).map(toAbsolute).filter(Boolean);
       ...(category && { category: categoryName || category }),
       offers: {
         "@type": "Offer",
-        "@id": `${url}/#offer`,
+        "@id": `${url}#offer`,
         url,
         priceCurrency: "PEN",
         ...(normalizedPrice !== null && { price: normalizedPrice }),
@@ -338,28 +338,28 @@ const productImages = getAllFullImages(product).map(toAbsolute).filter(Boolean);
   const webpageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": `${url}/#webpage`,
+    "@id": `${url}#webpage`,
     url,
     name,
     description: productDescription,
     inLanguage: "es-PE",
     isPartOf: ref(`${DOMAIN}/#website`),
-    about: ref(hasVariants ? `${url}/#productgroup` : `${url}/#product`),
+    about: ref(hasVariants ? `${url}#productgroup` : `${url}#product`),
     ...(primaryImage && { primaryImageOfPage: primaryImage }),
-    breadcrumb: ref(`${url}/#breadcrumb`),
+    breadcrumb: ref(`${url}#breadcrumb`),
   };
 
   // ----- Breadcrumb -----
   const breadcrumbItems = [
-    { "@type": "ListItem", position: 1, name: "Inicio", item: DOMAIN },
-    { "@type": "ListItem", position: 2, name: "Tienda", item: `${DOMAIN}/tienda` },
+    { "@type": "ListItem", position: 1, name: "Inicio", item: `${DOMAIN}/tienda/`},
+    { "@type": "ListItem", position: 2, name: "Tienda", item: `${DOMAIN}/tienda/`},
   ];
   if (category && categoryName) {
     breadcrumbItems.push({
       "@type": "ListItem",
       position: 3,
       name: categoryName,
-      item: `${DOMAIN}/categoria/${category}`,
+      item: `${DOMAIN}/categoria/${category}/`,
     });
   }
   breadcrumbItems.push({
@@ -372,7 +372,7 @@ const productImages = getAllFullImages(product).map(toAbsolute).filter(Boolean);
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": `${url}/#breadcrumb`,
+    "@id": `${url}#breadcrumb`,
     itemListElement: breadcrumbItems,
   };
 
@@ -385,7 +385,7 @@ const productImages = getAllFullImages(product).map(toAbsolute).filter(Boolean);
 // ============================================================
 export function generateCategorySchemas(category, categoryProducts) {
   const { slug, name, description } = category;
-  const url = `${DOMAIN}/categoria/${slug}`;
+  const url = `${DOMAIN}/categoria/${slug}/`;
 
   // Imagen de portada para la categoría:
   //   - si la categoría trae `image` propia, se usa
@@ -398,7 +398,7 @@ export function generateCategorySchemas(category, categoryProducts) {
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    "@id": `${url}/#itemlist`,
+    "@id": `${url}#itemlist`,
     name: `Productos en ${name}`,
     itemListElement: categoryProducts.map((p, i) => ({
       "@type": "ListItem",
@@ -411,24 +411,24 @@ export function generateCategorySchemas(category, categoryProducts) {
   const webpageSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "@id": `${url}/#webpage`,
+    "@id": `${url}#webpage`,
     url,
     name,
     description: description || `Encuentra ${name} al mejor precio.`,
     inLanguage: "es-PE",
     isPartOf: ref(`${DOMAIN}/#website`),
-    mainEntity: ref(`${url}/#itemlist`),
+    mainEntity: ref(`${url}#itemlist`),
     ...(primaryImage && { primaryImageOfPage: primaryImage }),
-    breadcrumb: ref(`${url}/#breadcrumb`),
+    breadcrumb: ref(`${url}#breadcrumb`),
   };
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": `${url}/#breadcrumb`,
+    "@id": `${url}#breadcrumb`,
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Inicio", item: DOMAIN },
-      { "@type": "ListItem", position: 2, name: "Tienda", item: `${DOMAIN}/tienda` },
+      { "@type": "ListItem", position: 1, name: "Inicio", item: `${DOMAIN}/tienda/`},
+      { "@type": "ListItem", position: 2, name: "Tienda", item: `${DOMAIN}/tienda/`},
       { "@type": "ListItem", position: 3, name, item: url },
     ],
   };
@@ -443,7 +443,7 @@ export function generateCategorySchemas(category, categoryProducts) {
 // vía los Product de cada ficha individual).
 // ============================================================
 export function generateStoreSchemas() {
-  const url = `${DOMAIN}/tienda`;
+  const url = `${DOMAIN}/tienda/`;
 
   // Misma imagen de marca que la home.
   // Recuerda usar la MISMA URL en <meta property="og:image"> de esta página.
@@ -455,22 +455,22 @@ export function generateStoreSchemas() {
   const webpageSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "@id": `${url}/#webpage`,
+    "@id": `${url}#webpage`,
     url,
     name: "Tienda",
     description: "Explora nuestro catálogo completo de accesorios y repuestos para autos: alarmas, audio, focos LED, cámaras de retroceso y más. Precios en soles y envío a todo el Perú.",
     inLanguage: "es-PE",
     isPartOf: ref(`${DOMAIN}/#website`),
     ...(primaryImage && { primaryImageOfPage: primaryImage }),
-    breadcrumb: ref(`${url}/#breadcrumb`),
+    breadcrumb: ref(`${url}#breadcrumb`),
   };
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "@id": `${url}/#breadcrumb`,
+    "@id": `${url}#breadcrumb`,
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Inicio", item: DOMAIN },
+      { "@type": "ListItem", position: 1, name: "Inicio", item: `${DOMAIN}/tienda/` },
       { "@type": "ListItem", position: 2, name: "Tienda", item: url },
     ],
   };

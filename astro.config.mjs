@@ -7,7 +7,7 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
    site: "https://autoboutiqueolga.com",
 
-  trailingSlash: "ignore",  //always
+  trailingSlash: "always",
 
 
    integrations: [

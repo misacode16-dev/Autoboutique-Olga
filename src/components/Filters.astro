@@ -46,7 +46,7 @@ const { categories, initialCategory = "", showCategoryFilter = true } = Astro.pr
 
   <!-- Filtro por vehículo -->
   <div class="border-b border-[#f0f0f0] pb-6" id="vehicle-filter-block">
-    <h2 class="text-[1.1rem] font-bold text-[#111111] mb-[18px]">Filtros</h2>
+    <p class="text-[1.1rem] font-bold text-[#111111] mb-[18px]">Filtros</p>
     <form class="flex flex-col gap-2.5" id="vehicle-filter-form">
       <div class="relative">
         <select id="filter-brand" class="w-full py-2.5 px-3.5 bg-[#f5f5f5] border border-[#f5f5f5] rounded-md text-[0.88rem] text-[#333] appearance-none cursor-pointer">
@@ -106,7 +106,7 @@ const { categories, initialCategory = "", showCategoryFilter = true } = Astro.pr
 
   <!-- Filtro por precio -->
   <div>
-    <h2 class="text-[1.1rem] font-bold text-[#111111] mb-[18px]">Precio máximo</h2>
+    <p class="text-[1.1rem] font-bold text-[#111111] mb-[18px]">Precio máximo</p>
     <input
       type="range"
       min="0"

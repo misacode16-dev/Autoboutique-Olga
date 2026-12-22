@@ -2,6 +2,7 @@
   {
     "slug": "parlantes-jbl-flex-4-5trfx55-5-pulgadas-para-carro",
     "name": "Parlantes JBL Flex 4 5TRFX55 para Carro 5 Pulgadas (Par) - Sonido Potente y Claro",
+    "seoTitle": "Parlantes JBL 5TRFX55 de 5\" para Carro",
     "category": "parlantes",
     "price": 140,
     "oldPrice": 180,
@@ -66,6 +67,7 @@
   {
   "slug": "parlantes-jbl-shock-wave-100w65-6-5-pulgadas-para-carro",
   "name": "Parlantes JBL Shock Wave 100W65 para Carro 6.5 Pulgadas (Par) - Medios Potentes y Claros",
+  "seoTitle": "Parlantes JBL Shock Wave 100W65 6.5\"",
   "category": "parlantes",
    "price": 320,
   "oldPrice": 360,
@@ -126,6 +128,7 @@
 {
   "slug": "parlantes-focal-auditor-acx-165-6-5-pulgadas-para-carro",
   "name": "Parlantes Focal Auditor ACX-165 para Carro 6.5 Pulgadas (Par) - Sonido de Alta Fidelidad",
+  "seoTitle": "Parlantes Focal Auditor ACX-165 6.5\"",
   "category": "parlantes",
   "price": 280,
   "oldPrice": 320,
@@ -189,6 +192,7 @@
 {
   "slug": "parlantes-aiwa-aws-6965p-6x9-pulgadas-para-carro",
   "name": "Parlantes AIWA AWS-6965P para Carro 6x9 Pulgadas (Par) - Graves Profundos, 3 Vías",
+  "seoTitle": "Parlantes AIWA AWS-6965P 6x9 3 Vías",
   "category": "parlantes",
   "price": 150,
   "oldPrice": 200,
@@ -249,6 +253,7 @@
 {
   "slug": "amplificador-black-hawk-bh-117-5-canales-3000w-para-carro",
   "name": "Amplificador Black Hawk BH-117 para Carro 5 Canales 3000W - Potencia para Todo tu Sistema",
+  "seoTitle": "Amplificador Black Hawk BH-117 5 Canales",
   "category": "amplificadores",
   "price": 450,
   "oldPrice": 500,
@@ -308,6 +313,7 @@
 {
   "slug": "kit-parlantes-black-hawk-bh-602cs-6-5-para-carro",
   "name": "Kit de Parlantes Black Hawk BH-602CS 6.5 Pulgadas para Carro - Sonido de Alta Calidad",
+  "seoTitle": "Kit Parlantes Black Hawk BH-602CS 6.5\"",
   "category": "componentes",
   "price": 190,
   "oldPrice": 250,
@@ -368,7 +374,8 @@
 {
   "slug": "parlante-black-hawk-bh-603-6-5-medio-para-carro",
   "name": "Parlante Black Hawk BH-603 6.5 Pulgadas Medio para Carro - Voces y Medios Definidos (450W)",
-  "category": "medios",
+  "seoTitle": "Parlante Medio Black Hawk BH-603 6.5\"",
+  "category": "parlantes-medios",
   "price": 180,
   "oldPrice": 220,
       "image": [
@@ -430,7 +437,8 @@
 {
   "slug": "parlante-medio-black-hawk-bh-605cng-6-5-para-carro",
   "name": "Parlante Medio Blackhawk BH 605CNG con Tweeter de Neodimio y Luz LED - 500W",
-  "category": "medios",
+  "seoTitle": "Parlante Medio Blackhawk BH-605CNG LED",
+  "category": "parlantes-medios",
   "price": 260,
   "oldPrice": 300,
         "image": [
@@ -473,7 +481,8 @@
 {
   "slug": "parlante-black-hawk-bh-608g-8-pulgadas-medio-para-carro",
   "name": "Parlante Black Hawk BH-608G 8 Pulgadas Medio para Carro - Voces y Medios Potentes (550W)",
-  "category": "medios",
+  "seoTitle": "Parlante Medio Black Hawk BH-608G 8\"",
+  "category": "parlantes-medios",
   "price": 230,
   "oldPrice": 270,
       "image": [
@@ -537,6 +546,7 @@
 {
   "slug": "tweeter-black-hawk-bh-s251-domo-para-carro",
   "name": "Tweeter Black Hawk BH-S251 para Carro - Agudos Claros y Definidos (100W RMS)",
+  "seoTitle": "Tweeter Black Hawk BH-S251 para Carro",
   "category": "tweeters",
   "price": 80,
   "oldPrice": 120,
@@ -595,18 +605,19 @@
 {
   "slug": "parlantes-black-hawk-bh-609-pro-6x9-pulgadas-para-carro",
   "name": "Parlantes Black Hawk BH-609 PRO para Carro 6x9 Pulgadas (Par) - Graves Profundos y Agudos Definidos",
+  "seoTitle": "Parlantes Black Hawk BH-609 PRO 6x9",
   "category": "parlantes",
   "price": 290,
   "oldPrice": 330,
       "image": [
-    "/parlantes/BH-609 PRO/bh-609-pro.webp",
-    "/parlantes/BH-609 PRO/bh-609-pro-trasera.webp",
-    "/parlantes/BH-609 PRO/bh-609-pro-mascara.webp"
+    "/parlantes/BH-609-PRO/bh-609-pro.webp",
+    "/parlantes/BH-609-PRO/bh-609-pro-trasera.webp",
+    "/parlantes/BH-609-PRO/bh-609-pro-mascara.webp"
   ],
     "images": [
-    "/parlantes/BH-609 PRO/bh-609-pro.webp",
-    "/parlantes/BH-609 PRO/bh-609-pro-trasera-mini.webp",
-    "/parlantes/BH-609 PRO/bh-609-pro-mascara-mini.webp"
+    "/parlantes/BH-609-PRO/bh-609-pro.webp",
+    "/parlantes/BH-609-PRO/bh-609-pro-trasera-mini.webp",
+    "/parlantes/BH-609-PRO/bh-609-pro-mascara-mini.webp"
   ],
   "productDetails": "Si tu carro tiene el espacio ovalado de 6x9 pulgadas en la parte trasera y quieres un salto real de calidad, este Black Hawk BH-609 PRO te da graves profundos y agudos bien definidos en un solo parlante, cubriendo todo el rango de la música sin dejar nada apagado. Con 200W RMS reales y hasta 600W en picos, suena fuerte y claro incluso a volumen alto, sin distorsionarse. Además, gracias a su buena sensibilidad, no necesitas subir tanto el volumen de tu radio para conseguir un sonido potente, lo que también ayuda a que el equipo trabaje con menos esfuerzo. Se instala directo en el espacio original de tu carro, sin necesidad de amplificador adicional, aunque si ya tienes uno, vas a notar aún más su potencia. Ideal si buscas mejorar el sonido de tu carro con un parlante robusto y de mayor nivel que uno básico.",
   "productDescription": "Parlantes Black Hawk BH-609 PRO de 6x9 pulgadas para tu carro. Graves profundos y agudos definidos, 200W RMS. Se instala fácil en el espacio original, sin amplificador adicional. Vienen en par.",
@@ -656,6 +667,7 @@
 {
   "slug": "subwoofer-activo-black-hawk-bh-sw10-3ust-10-pulgadas",
   "name": "Subwoofer Activo Black Hawk BH-SW10.3UST 10 Pulgadas - Graves Profundos con Amplificador Incluido (900W)",
+  "seoTitle": "Subwoofer Activo Black Hawk BH-SW10.3UST",
   "category": "subwoofers-amplificados",
   "price": 420,
   "oldPrice": 480,
@@ -715,6 +727,7 @@
 {
   "slug": "subwoofer-black-hawk-bh-sw10wbx-caja-slim-10-pulgadas-para-carro",
   "name": "Subwoofer Black Hawk BH-SW10WBX Caja Slim 10 Pulgadas para Carro - Graves Potentes en Espacio Reducido (800W)",
+  "seoTitle": "Subwoofer Slim Black Hawk BH-SW10WBX 10\"",
   "category": "subwoofers-amplificados",
   "price": 430,
   "oldPrice": 470,
@@ -780,18 +793,19 @@
 {
   "slug": "subwoofer-black-hawk-bh-sw12lj-slim-12-pulgadas-para-carro",
   "name": "Subwoofer Black Hawk BH-SW12LJ SLIM 12 Pulgadas para Carro - Graves Potentes en Diseño Delgado (1000W)",
+  "seoTitle": "Subwoofer Slim Black Hawk BH-SW12LJ 12\"",
   "category": "subwoofers",
   "price": 250,
   "oldPrice": 300,
       "image": [
-    "/parlantes/BH-SW12LJ SLIM/bh-sw12lj-slim.webp",
-    "/parlantes/BH-SW12LJ SLIM/bh-sw12lj-slim-diagonal.webp",
-    "/parlantes/BH-SW12LJ SLIM/bh-sw12lj-slim-trasera.webp"
+    "/parlantes/BH-SW12LJ-SLIM/bh-sw12lj-slim.webp",
+    "/parlantes/BH-SW12LJ-SLIM/bh-sw12lj-slim-diagonal.webp",
+    "/parlantes/BH-SW12LJ-SLIM/bh-sw12lj-slim-trasera.webp"
   ],
     "images": [
-    "/parlantes/BH-SW12LJ SLIM/bh-sw12lj-slim-mini.webp",
-    "/parlantes/BH-SW12LJ SLIM/bh-sw12lj-slim-diagonal-mini.webp",
-    "/parlantes/BH-SW12LJ SLIM/bh-sw12lj-slim-trasera-mini.webp"
+    "/parlantes/BH-SW12LJ-SLIM/bh-sw12lj-slim-mini.webp",
+    "/parlantes/BH-SW12LJ-SLIM/bh-sw12lj-slim-diagonal-mini.webp",
+    "/parlantes/BH-SW12LJ-SLIM/bh-sw12lj-slim-trasera-mini.webp"
   ],
   "productDetails": "Este subwoofer de 12 pulgadas está hecho para quienes quieren un grave grande y contundente, pero sin la instalación abultada que normalmente ocupan los subwoofers de este tamaño. Su diseño slim (delgado) permite instalarlo en espacios más reducidos sin perder la fuerza de sonido que esperas de un 12 pulgadas. A diferencia de un subwoofer activo, este viene sin amplificador ni caja incluida: necesitas instalarlo dentro de una caja acústica (sellada o ventilada) y conectarlo a un amplificador para que funcione. Por eso es la opción ideal si ya tienes pensado armar un sistema de sonido personalizado o si vas a pedirle a tu instalador de confianza que te arme una caja a la medida de tu carro. Con 300W RMS reales y hasta 1000W en picos, tiene la potencia suficiente para dar un grave profundo y de calidad en tu sistema.",
   "productDescription": "Subwoofer Black Hawk BH-SW12LJ SLIM de 12 pulgadas para tu carro, diseño delgado, 300W RMS. Requiere caja acústica y amplificador aparte (no incluidos). Ideal para armar un sistema de sonido personalizado.",
@@ -842,6 +856,7 @@
 {
   "slug": "subwoofer-black-hawk-bh-sw12ljd-12-pulgadas-doble-bobina-para-carro",
   "name": "Subwoofer Black Hawk BH-SW12LJD 12 Pulgadas Doble Bobina para Carro - Grave de Alta Potencia (2000W)",
+  "seoTitle": "Subwoofer Black Hawk BH-SW12LJD 2000W",
   "category": "subwoofers",
   "price": 250,
   "oldPrice": 300,
@@ -904,6 +919,7 @@
 {
   "slug": "subwoofer-black-hawk-bh-sw12xzg-12-pulgadas-x-series-para-carro",
   "name": "Subwoofer Black Hawk BH-SW12XZG X Series 12 Pulgadas para Carro - Máxima Potencia de Grave (800W RMS)",
+  "seoTitle": "Subwoofer Black Hawk BH-SW12XZG 12\"",
   "category": "subwoofers",
   "price": 360,
   "oldPrice": 400,
@@ -963,6 +979,7 @@
 {
   "slug": "subwoofer-black-hawk-bh-sw12ztx-12-pulgadas-x-series-1000w-para-carro",
   "name": "Subwoofer Black Hawk BH-SW12ZTX X Series 12 Pulgadas para Carro - El de Mayor Potencia (1000W RMS)",
+  "seoTitle": "Subwoofer Black Hawk BH-SW12ZTX 12\"",
   "category": "subwoofers",
   "price": 420,
   "oldPrice": 460,
@@ -1026,6 +1043,7 @@
 {
   "slug": "tweeter-bala-black-hawk-bh-tw10-para-carro",
   "name": "Tweeter Bala Black Hawk BH-TW10 para Carro (Par) - Agudos Claros y Definidos",
+  "seoTitle": "Tweeter Bala Black Hawk BH-TW10 (Par)",
   "category": "tweeters",
   "price": 38,
   "oldPrice": 70,
@@ -1087,6 +1105,7 @@
 {
   "slug": "kit-parlantes-hertz-dsk165-3-6-5-para-carro",
   "name": "Kit de Parlantes Hertz DSK 165.3 6.5 Pulgadas para Carro - Sonido Italiano de Alta Fidelidad",
+  "seoTitle": "Kit de Parlantes Hertz DSK 165.3 6.5\"",
   "category": "componentes",
   "price": 320,
   "oldPrice": 360,
@@ -1147,6 +1166,7 @@
 {
   "slug": "kit-parlantes-jbl-gt7-6c-6-5-para-carro",
   "name": "Kit de Parlantes JBL GT7-6C 6.5 Pulgadas para Carro - Sonido y Estilo (Fácil Instalación)",
+  "seoTitle": "Kit de Parlantes JBL GT7-6C 6.5\"",
   "category": "componentes",
   "price": 260,
   "oldPrice": 300,
@@ -1209,6 +1229,7 @@
 {
   "slug": "kit-parlantes-jbl-gto-609c-grand-touring-6-5-para-carro",
   "name": "Kit de Parlantes JBL GTO 609C Grand Touring 6.5 Pulgadas para Carro - Alta Potencia (90W RMS)",
+  "seoTitle": "Kit de Parlantes JBL GTO 609C 6.5\"",
   "category": "componentes",
   "price": 450,
   "oldPrice": 500,
@@ -1272,6 +1293,7 @@
 {
   "slug": "parlantes-jbl-gto-629-6-5-pulgadas-para-carro",
   "name": "Parlantes JBL GTO-629 6.5 Pulgadas para Carro (Par) - Sonido Potente y Equilibrado (60W RMS)",
+  "seoTitle": "Parlantes JBL GTO-629 6.5\" para Carro",
   "category": "parlantes",
   "price": 400,
   "oldPrice": 450,
@@ -1334,6 +1356,7 @@
 {
   "slug": "kit-parlantes-musway-mc6-2c-6-5-para-carro",
   "name": "Kit de Parlantes Musway MC6.2C 6.5 Pulgadas para Carro - Agudos Suaves y Graves Contundentes (100W RMS)",
+  "seoTitle": "Kit de Parlantes Musway MC6.2C 6.5\"",
   "category": "componentes",
   "price": 300,
   "oldPrice": 340,
@@ -1395,6 +1418,7 @@
 {
   "slug": "parlantes-musway-mc62-6-5-pulgadas-para-carro",
   "name": "Parlantes Musway MC62 6.5 Pulgadas para Carro (Par) - Sonido Alemán de Alta Fidelidad (100W RMS)",
+  "seoTitle": "Parlantes Musway MC62 6.5\" para Carro",
   "category": "parlantes",
   "price": 200,
   "oldPrice": 250,
@@ -1456,7 +1480,8 @@
 {
   "slug": "parlante-7power-sm-6-4-6-pulgadas-neodimio-medio-para-carro",
   "name": "Parlante 7Power SM-6.4 6 Pulgadas Medio Neodimio para Carro - Voces Claras, Diseño Ultra Delgado (150W RMS)",
-  "category": "medios",
+  "seoTitle": "Parlante Medio 7Power SM-6.4 Neodimio",
+  "category": "parlantes-medios",
   "price": 220,
   "oldPrice": 260,
       "image": [
@@ -1517,6 +1542,7 @@
 {
   "slug": "kit-parlantes-jbl-stage2-65c-6-5-para-carro",
   "name": "Kit de Parlantes JBL Stage2 65C 6.5 Pulgadas para Carro - La Línea Más Reciente de JBL (90W RMS, 720W Pico)",
+  "seoTitle": "Kit de Parlantes JBL Stage2 65C 6.5\"",
   "category": "componentes",
   "price": 320,
   "oldPrice": 280,
@@ -1581,6 +1607,7 @@
 {
   "slug": "parlantes-jbl-stage2-65m-6-5-3-vias-para-carro",
   "name": "Parlantes JBL Stage2 65M 6.5 Pulgadas 3 Vías para Carro (Par) - Sonido Completo, Instalación Directa (480W)",
+  "seoTitle": "Parlantes JBL Stage2 65M 6.5\" 3 Vías",
   "category": "parlantes",
   "price": 0,
   "oldPrice": 0,
@@ -1643,6 +1670,7 @@
 {
   "slug": "kit-parlantes-jbl-stage3-68cf-6-5-para-carro",
   "name": "Kit de Parlantes JBL Stage3 68CF 6.5 Pulgadas para Carro - El Tope de Gama JBL (95W RMS, 760W Pico)",
+  "seoTitle": "Kit de Parlantes JBL Stage3 68CF 6.5\"",
   "category": "componentes",
   "price": 250,
   "oldPrice": 300,
@@ -1708,6 +1736,7 @@
 {
   "slug": "parlantes-jbl-stage3-68mf-6-5-3-vias-para-carro",
   "name": "Parlantes JBL Stage3 68MF 6.5 Pulgadas 3 Vías para Carro (Par) - Máxima Calidad JBL en Todo-en-Uno (70W RMS)",
+  "seoTitle": "Parlantes JBL Stage3 68MF 6.5\" 3 Vías",
   "category": "parlantes",
   "price": 0,
   "oldPrice": 0,
@@ -1770,6 +1799,7 @@
 {
   "slug": "parlante-aiwa-5-25-pulgadas-2-vias-150w-taw-1323",
   "name": "Parlante Aiwa 5.25\" 2 Vías 150W - TAW-1323",
+  "seoTitle": "Parlante Aiwa TAW-1323 5.25\" 2 Vías",
   "category": "parlantes",
   "price": 95,
   "oldPrice": 135,
@@ -1812,6 +1842,7 @@
 {
   "slug": "parlante-aiwa-6-5-2-vias-200w-taw-1633",
   "name": "Parlante Aiwa 6.5\" 2 Vías 200W - TAW-1633",
+  "seoTitle": "Parlante Aiwa TAW-1633 6.5\" 2 Vías",
   "category": "parlantes",
     "price": 100,
   "oldPrice": 150,
@@ -1857,6 +1888,7 @@
 {
   "slug": "parlantes-pioneer-ts-6900pro-6x9-pulgadas-para-carro",
   "name": "Parlantes Pioneer TS-6900PRO para Carro 6x9 Pulgadas (Par) - Alta Potencia y Sensibilidad (100W)",
+  "seoTitle": "Parlantes Pioneer TS-6900PRO 6x9",
   "category": "parlantes",
   "price": 460,
   "oldPrice": 500,
@@ -1922,6 +1954,7 @@
 {
   "slug": "kit-parlantes-pioneer-ts-a1608c-6-5-para-carro",
   "name": "Kit de Parlantes Pioneer TS-A1608C 6.5 Pulgadas para Carro - Compatible con Más Modelos (80W RMS)",
+  "seoTitle": "Kit de Parlantes Pioneer TS-A1608C 6.5\"",
   "category": "componentes",
   "price": 370,
   "oldPrice": 410,
@@ -1986,6 +2019,7 @@
 {
   "slug": "parlantes-pioneer-ts-a1678s-6-5-3-vias-para-carro",
   "name": "Parlantes Pioneer TS-A1678S 6.5 Pulgadas 3 Vías para Carro (Par) - Renueva tu Sonido de Fábrica (70W RMS)",
+  "seoTitle": "Parlantes Pioneer TS-A1678S 6.5\" 3 Vías",
   "category": "parlantes",
   "price": 210,
   "oldPrice": 250,
@@ -2049,6 +2083,7 @@
 {
   "slug": "parlantes-pioneer-ts-a1688s-6-5-4-vias-para-carro",
   "name": "Parlantes Pioneer TS-A1688S 6.5 Pulgadas 4 Vías para Carro (Par) - El Más Completo de la Serie A (80W RMS)",
+  "seoTitle": "Parlantes Pioneer TS-A1688S 6.5\" 4 Vías",
   "category": "parlantes",
   "price": 270,
   "oldPrice": 310,
@@ -2110,6 +2145,7 @@
 {
   "slug": "subwoofer-pioneer-ts-a3000ls4-12-pulgadas-slim-para-carro",
   "name": "Subwoofer Pioneer TS-A3000LS4 12 Pulgadas Diseño Slim para Carro - Alta Potencia en Poco Espacio (400W RMS)",
+  "seoTitle": "Subwoofer Slim Pioneer TS-A3000LS4 12\"",
   "category": "subwoofers",
   "price": 530,
   "oldPrice": 570,
@@ -2172,6 +2208,7 @@
 {
   "slug": "parlantes-pioneer-ts-a6968s-6x9-4-vias-para-carro",
   "name": "Parlantes Pioneer TS-A6968S 6x9 Pulgadas 4 Vías para Carro (Par) - Serie A, Sonido Detallado (90W RMS)",
+  "seoTitle": "Parlantes Pioneer TS-A6968S 6x9 4 Vías",
   "category": "parlantes",
   "price": 230,
   "oldPrice": 2280,
@@ -2235,6 +2272,7 @@
 {
   "slug": "parlantes-pioneer-ts-a6978s-6x9-4-vias-gama-media-para-carro",
   "name": "Parlantes Pioneer TS-A6978S 6x9 Pulgadas 4 Vías para Carro (Par) - Serie A Gama Media, Más Potencia (100W RMS)",
+  "seoTitle": "Parlantes Pioneer TS-A6978S 6x9 4 Vías",
   "category": "parlantes",
   "price": 260,
   "oldPrice": 300,
@@ -2296,6 +2334,7 @@
 {
   "slug": "parlantes-pioneer-ts-a6998s-6x9-5-vias-para-carro",
   "name": "Parlantes Pioneer TS-A6998S 6x9 Pulgadas 5 Vías para Carro (Par) - El Más Potente de la Serie A (150W RMS)",
+  "seoTitle": "Parlantes Pioneer TS-A6998S 6x9 5 Vías",
   "category": "parlantes",
   "price": 360,
   "oldPrice": 400,
@@ -2359,6 +2398,7 @@
 {
   "slug": "parlantes-pioneer-ts-g1320f-5-25-pulgadas-para-carro",
   "name": "Parlantes Pioneer TS-G1320F 5.25 Pulgadas para Carro (Par) - Graves con Más Impacto (250W Max)",
+  "seoTitle": "Parlantes Pioneer TS-G1320F 5.25\"",
   "category": "parlantes",
   "price": 160,
   "oldPrice": 200,
@@ -2423,6 +2463,7 @@
 {
   "slug": "parlantes-pioneer-ts-g1610f-2-6-5-pulgadas-para-carro",
   "name": "Parlantes Pioneer TS-G1610F-2 6.5 Pulgadas para Carro (Par) - Sonido Equilibrado, Opción Económica Pioneer (280W Max)",
+  "seoTitle": "Parlantes Pioneer TS-G1610F-2 6.5\"",
   "category": "parlantes",
   "price": 130,
   "oldPrice": 180,
@@ -2487,7 +2528,8 @@
 {
   "slug": "parlante-pioneer-ts-m651pro-6-5-medio-graves-para-carro",
   "name": "Parlante Pioneer TS-M651PRO 6.5 Pulgadas Medio-Graves para Carro - Alta Sensibilidad y Fuerza (120W RMS)",
-  "category": "medios",
+  "seoTitle": "Parlante Medio Pioneer TS-M651PRO 6.5\"",
+  "category": "parlantes-medios",
   "price": 420,
   "oldPrice": 480,
       "image": [
@@ -2551,7 +2593,8 @@
 {
   "slug": "parlante-pioneer-ts-m1610pro-6-medio-para-carro",
   "name": "Parlante Pioneer TS-M1610PRO 6 Pulgadas Medio para Carro - Máxima Sensibilidad (100W RMS)",
-  "category": "medios",
+  "seoTitle": "Parlante Medio Pioneer TS-M1610PRO 6\"",
+  "category": "parlantes-medios",
   "price": 290,
   "oldPrice": 330,
       "image": [
@@ -2613,6 +2656,7 @@
 {
   "slug": "parlantes-pioneer-ts-r1651s-2-6-5-serie-r-3-vias-para-carro",
   "name": "Parlantes Pioneer TS-R1651S-2 6.5 Pulgadas Serie R 3 Vías para Carro (Par) - Sonido Poderoso y Agresivo",
+  "seoTitle": "Parlantes Pioneer TS-R1651S-2 6.5\"",
   "category": "parlantes",
   "price": 190,
   "oldPrice": 240,
@@ -2675,6 +2719,7 @@
 {
   "slug": "subwoofer-pioneer-ts-w312d4-12-pulgadas-champion-series-para-carro",
   "name": "Subwoofer Pioneer TS-W312D4 12 Pulgadas Champion Series para Carro - Bajos Extremos (500W RMS)",
+  "seoTitle": "Subwoofer Pioneer TS-W312D4 12\" Champion",
   "category": "subwoofers",
   "price": 310,
   "oldPrice": 350,
@@ -2738,6 +2783,7 @@
 {
   "slug": "subwoofer-pioneer-ts-w3004d4-12-pulgadas-champion-series-pro-para-carro",
   "name": "Subwoofer Pioneer TS-W3004D4 12 Pulgadas Champion Series PRO para Carro - El Más Potente de Pioneer (800W RMS)",
+  "seoTitle": "Subwoofer Pioneer TS-W3004D4 12\"",
   "category": "subwoofers",
   "price": 520,
   "oldPrice": 560,
@@ -2801,6 +2847,7 @@
 {
   "slug": "parlantes-pervoi-xs-fb1030-4-pulgadas-para-carro",
   "name": "Parlantes Pervoi XS-FB1030 4 Pulgadas para Carro (Par) - Ideal para Salpicadero y Puertas, Fácil Instalación",
+  "seoTitle": "Parlantes Pervoi XS-FB1030 4\" para Carro",
   "category": "parlantes",
   "price": 60,
   "oldPrice": 100,
@@ -2862,6 +2909,7 @@
 {
   "slug": "parlantes-pervoi-xs-fb1630-6-pulgadas-3-vias-para-carro",
   "name": "Parlantes Pervoi XS-FB1630 6 Pulgadas 3 Vías para Carro (Par) - Graves Potentes, Opción Económica (420W)",
+  "seoTitle": "Parlantes Pervoi XS-FB1630 6\" 3 Vías",
   "category": "parlantes",
   "price": 60,
   "oldPrice": 100,
@@ -2925,6 +2973,7 @@
 {
   "slug": "kit-cables-7power-akit-4-para-amplificador-carro",
   "name": "Kit de Cables 7Power AKIT-4 para Amplificador de Carro - Todo lo que Necesitas en Uno (Calibre 4GA)",
+  "seoTitle": "Kit de Cables 7Power AKIT-4 Amplificador",
   "category": "cablerias",
   "price": 90,
   "oldPrice": 130,
@@ -2984,6 +3033,7 @@
 {
   "slug": "kit-parlantes-7power-mk6-5c-6-5-para-carro",
   "name": "Kit de Parlantes 7Power MK6.5C 6.5 Pulgadas para Carro - Sonido Limpio y Voces Definidas (50W RMS)",
+  "seoTitle": "Kit de Parlantes 7Power MK6.5C 6.5\"",
   "category": "componentes",
   "price": 160,
   "oldPrice": 200,
@@ -3049,6 +3099,7 @@
 {
   "slug": "kit-cables-7power-ofckit-4-100-cobre-para-amplificador-carro",
   "name": "Kit de Cables 7Power OFCKIT-4 100% Cobre para Amplificador de Carro - Máxima Conducción de Energía (Calibre 4GA)",
+  "seoTitle": "Kit Cables 7Power OFCKIT-4 100% Cobre",
   "category": "cablerias",
   "price": 190,
   "oldPrice": 240,
@@ -3109,7 +3160,8 @@
 {
   "slug": "parlante-essatto-esa-t065sr-6-5-medio-slim-para-carro",
   "name": "Parlante Essatto ESA-T065SR 6.5 Pulgadas Medio Slim para Carro - Alta Potencia Real (350W RMS)",
-  "category": "medios",
+  "seoTitle": "Parlante Medio Essatto ESA-T065SR 6.5\"",
+  "category": "parlantes-medios",
   "price": 200,
   "oldPrice": 250,
       "image": [
@@ -3176,7 +3228,8 @@
 {
   "slug": "parlante-7power-st-6-4-6-5-medio-con-tweeter-para-carro",
   "name": "Parlante 7Power ST-6.4 6.5 Pulgadas Medio con Tweeter Incluido para Carro - Voces y Agudos en Uno (300W RMS)",
-  "category": "medios",
+  "seoTitle": "Parlante Medio 7Power ST-6.4 con Tweeter",
+  "category": "parlantes-medios",
   "price": 220,
   "oldPrice": 260,
       "image": [
@@ -3234,6 +3287,7 @@
 {
   "slug": "parlantes-aiwa-10cm-2-vias-150w-aws1065p",
   "name": "Parlantes Aiwa 10cm 2 Vías 150W - AWS-1065P",
+  "seoTitle": "Parlantes Aiwa AWS-1065P 10 cm 2 Vías",
   "category": "parlantes",
   "price": 90,
   "oldPrice": 130,
@@ -3279,6 +3333,7 @@
 {
   "slug": "componentes-blackhawk-bh-658cst-6-5-380w-rms",
   "name": "Componentes de Audio Black Hawk BH-658CST 6.5\" - 380W RMS",
+  "seoTitle": "Componentes Black Hawk BH-658CST 6.5\"",
   "category": "componentes",
   "price": 260,
   "oldPrice": 300,
@@ -3322,6 +3377,7 @@
 {
   "slug": "autoradio-aiwa-aw-5444bt-bluetooth-usb-sd-para-carro",
   "name": "Autoradio AIWA AW-5444BT con Bluetooth, USB y SD para auto - Conecta tu Celular sin Cables (Asistente de Voz)",
+  "seoTitle": "Autoradio AIWA AW-5444BT Bluetooth USB",
   "category": "autoradios",
   "price": 160,
   "oldPrice": 200,
@@ -3383,6 +3439,7 @@
 {
   "slug": "autoradio-aiwa-aw-w470c-pantalla-tactil-carplay-android-auto",
   "name": "Autoradio AIWA AW-W470C con Pantalla Táctil 6.28 CarPlay y Android Auto",
+  "seoTitle": "Autoradio AIWA AW-W470C CarPlay Android",
   "category": "autoradios",
   "price": 330,
   "oldPrice": 370,
@@ -3447,6 +3504,7 @@
 {
   "slug": "autoradio-kenwood-kmm-bt332-bluetooth-para-carro",
   "name": "Autoradio Kenwood KMM-BT332 con Bluetooth para Carro - Conecta 2 Celulares a la Vez, Sonido de Alta Calidad",
+  "seoTitle": "Autoradio Kenwood KMM-BT332 Bluetooth",
   "category": "autoradios",
   "price": 340,
   "oldPrice": 390,
@@ -3514,6 +3572,7 @@
 {
   "slug": "autoradio-pioneer-mvh-s145bt-bluetooth-control-volante-para-carro",
   "name": "Autoradio Pioneer MVH-S145BT con Bluetooth y Control desde el Volante para Carro - Sonido Pioneer sin Distraerte",
+  "seoTitle": "Autoradio Pioneer MVH-S145BT Bluetooth",
   "category": "autoradios",
   "price": 250,
   "oldPrice": 300,
@@ -3574,6 +3633,7 @@
 {
   "slug": "autoradio-pioneer-mvh-s325bt-smart-sync-bluetooth-para-carro",
   "name": "Autoradio Pioneer MVH-S325BT con Pioneer Smart Sync y Bluetooth para Carro - Lleva tus Apps al Tablero (Anti-robo)",
+  "seoTitle": "Autoradio Pioneer MVH-S325BT Smart Sync",
   "category": "autoradios",
   "price": 360,
   "oldPrice": 400,
@@ -3641,6 +3701,7 @@
 {
   "slug": "autoradio-pioneer-mvh-x700bt-bluetooth-club-lights-smart-sync-para-carro",
   "name": "Autoradio Pioneer MVH-X700BT Bluetooth con Luces Club Lights y Smart Sync para Carro - Convierte tu Carro en Fiesta",
+  "seoTitle": "Autoradio Pioneer MVH-X700BT Bluetooth",
   "category": "autoradios",
   "price": 480,
   "oldPrice": 520,
@@ -3708,6 +3769,7 @@
 {
   "slug": "portaplacas-baic-para-auto-y-camioneta",
   "name": "Portaplacas BAIC para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas BAIC Acero Galvanizado (Par)",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -3767,6 +3829,7 @@
 {
   "slug": "portaplacas-changan-para-auto-y-camioneta",
   "name": "Portaplacas Changan para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Changan Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -3827,6 +3890,7 @@
 {
   "slug": "portaplacas-chevrolet-para-auto-y-camioneta",
   "name": "Portaplacas Chevrolet para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Chevrolet Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -3888,6 +3952,7 @@
 {
   "slug": "portaplacas-dfsk-para-auto-y-camioneta",
   "name": "Portaplacas DFSK para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas DFSK Acero Galvanizado (Par)",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -3946,6 +4011,7 @@
 {
   "slug": "portaplacas-ford-para-auto-y-camioneta",
   "name": "Portaplacas Ford para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Ford Acero Galvanizado (Par)",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4004,6 +4070,7 @@
 {
   "slug": "portaplacas-foton-para-auto-y-camioneta",
   "name": "Portaplacas Foton para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Foton Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4063,6 +4130,7 @@
 {
   "slug": "portaplacas-geely-para-auto-y-camioneta",
   "name": "Portaplacas Geely para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Geely Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4122,6 +4190,7 @@
 {
   "slug": "portaplacas-honda-para-auto-y-camioneta",
   "name": "Portaplacas Honda para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Honda Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4183,6 +4252,7 @@
 {
   "slug": "portaplacas-hyundai-para-auto-y-camioneta",
   "name": "Portaplacas Hyundai para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Hyundai Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4245,6 +4315,7 @@
 {
   "slug": "portaplacas-jac-motors-para-auto-y-camioneta",
   "name": "Portaplacas JAC Motors para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas JAC Motors Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4303,6 +4374,7 @@
 {
   "slug": "portaplacas-jetour-para-auto-y-camioneta",
   "name": "Portaplacas Jetour para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Jetour Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4364,6 +4436,7 @@
 {
   "slug": "portaplacas-kia-para-auto-y-camioneta",
   "name": "Portaplacas Kia para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Kia Acero Galvanizado (Par)",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4426,6 +4499,7 @@
 {
   "slug": "portaplacas-lifan-para-auto-y-camioneta",
   "name": "Portaplacas Lifan para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Lifan Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4488,6 +4562,7 @@
 {
   "slug": "portaplacas-mazda-para-auto-y-camioneta",
   "name": "Portaplacas Mazda para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Mazda Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4552,6 +4627,7 @@
 {
   "slug": "portaplacas-mitsubishi-para-auto-y-camioneta",
   "name": "Portaplacas Mitsubishi para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Mitsubishi Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4618,6 +4694,7 @@
 {
   "slug": "portaplacas-nissan-para-auto-y-camioneta",
   "name": "Portaplacas Nissan para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Nissan Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4682,6 +4759,7 @@
 {
   "slug": "portaplacas-peugeot-para-auto-y-camioneta",
   "name": "Portaplacas Peugeot para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Peugeot Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4746,6 +4824,7 @@
 {
   "slug": "portaplacas-ford-ranger-xlt-para-camioneta",
   "name": "Portaplacas Ford Ranger XLT para Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Ford Ranger XLT (Par)",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4811,6 +4890,7 @@
 {
   "slug": "portaplacas-republica-del-peru-para-auto-y-camioneta",
   "name": "Portaplacas República del Perú para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas República del Perú (Par)",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4876,6 +4956,7 @@
 {
   "slug": "portaplacas-subaru-para-auto-y-camioneta",
   "name": "Portaplacas Subaru para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Subaru Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -4942,6 +5023,7 @@
 {
   "slug": "portaplacas-suzuki-para-auto-y-camioneta",
   "name": "Portaplacas Suzuki para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Suzuki Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -5009,6 +5091,7 @@
 {
   "slug": "portaplacas-toyota-para-auto-y-camioneta",
   "name": "Portaplacas Toyota para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Toyota Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -5075,6 +5158,7 @@
 {
   "slug": "portaplacas-volkswagen-para-auto-y-camioneta",
   "name": "Portaplacas Volkswagen para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Volkswagen Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -5140,6 +5224,7 @@
 {
   "slug": "portaplacas-great-wall-para-auto-y-camioneta",
   "name": "Portaplacas Great Wall para Auto y Camioneta - Acero Galvanizado Universal (Par)",
+  "seoTitle": "Portaplacas Great Wall Acero Galvanizado",
   "category": "portaplacas-para-auto",
   "price": 50,
   "oldPrice": 85,
@@ -5292,21 +5377,21 @@
 {
   "slug": "alarma-autorus-a5-llave-flip-bluetooth-para-auto",
   "name": "Alarma Autorus A5 con Llave Flip para Auto Toyota, Nissan, Kia y Hyundai - Bluetooth, Seguros Eléctricos y App desde tu Celular",
-  "seoTitle": "Alarma Autorus Llave Flip A5 Bluetooth para Auto",
+  "seoTitle": "Alarma Autorus A5 Llave Flip Bluetooth",
   "category": "alarma-autorus",
   "price": 130,
   "oldPrice": 180,
   "image": [
     "/alarmas/llave-flip-autorus/alarma-flip-autorus.webp",
     "/alarmas/llave-flip-autorus/toyota/alarma-autorus-toyota.webp",
-    "/alarmas/llave-flip-autorus/toyota/caja-alarma-llave flip-autorus-toyota.webp",
+    "/alarmas/llave-flip-autorus/toyota/caja-alarma-llave-flip-autorus-toyota.webp",
     "/alarmas/llave-flip-autorus/toyota/controles-alarma-autorus-toyota.webp",
     "/alarmas/llave-flip-autorus/toyota/llave-flip-autorus-toyota.webp"
   ],
   "images": [
     "/alarmas/llave-flip-autorus/alarma-flip-autorus-mini.webp",
     "/alarmas/llave-flip-autorus/toyota/alarma-autorus-toyota-mini.webp",
-    "/alarmas/llave-flip-autorus/toyota/caja-alarma-llave flip-autorus-toyota-mini.webp",
+    "/alarmas/llave-flip-autorus/toyota/caja-alarma-llave-flip-autorus-toyota-mini.webp",
     "/alarmas/llave-flip-autorus/toyota/controles-alarma-autorus-toyota-mini.webp",
     "/alarmas/llave-flip-autorus/toyota/llave-flip-autorus-toyota-mini.webp"
   ],
@@ -5437,6 +5522,7 @@
 {
   "slug": "alarma-genius-g24se-prox-series-para-auto",
   "name": "Alarma Genius G24SE Prox Series",
+  "seoTitle": "Alarma Genius G24SE Prox para Auto",
   "category": "alarma-genius",
   "price": 100,
   "oldPrice": 150,
@@ -5569,6 +5655,7 @@
 {
   "slug": "alarma-sgf-3001-integrada-control-original-para-auto",
   "name": "Alarma SGF 3001 Premium para Auto - Se Integra a tu Control Original de Fábrica",
+  "seoTitle": "Alarma SGF 3001 Premium para Auto",
   "category": "alarma-sgf",
   "price": 180,
   "oldPrice": 220,
@@ -5629,7 +5716,7 @@
 {
   "slug": "alarma-quality-q110-q125-q150-para-auto",
   "name": "Alarma Quality Q-110 Q-125 Q-150 para Auto - Detecta Movimiento Cerca de tu Carro (2 Controles)",
-  "seoTitle": "Alarma Quality Q-110, Q-125 y Q-150 para Auto",
+  "seoTitle": "Alarma Quality Q-110, Q-125 y Q-150",
   "category": "alarma-quality",
   "price": 90,
   "oldPrice": 120,
@@ -5767,6 +5854,7 @@
 {
   "slug": "alarma-longstar-premium-control-lcd-2-vias-para-auto",
   "name": "Alarma Longstar Premium 2 Vías con Control LCD para Auto - Sabe lo que Pasa con tu Carro a 5000m",
+  "seoTitle": "Alarma Longstar Premium 2 Vías LCD",
   "category": "alarmas-longstar",
   "price": 230,
   "oldPrice": 270,
@@ -5830,6 +5918,7 @@
 {
   "slug": "alarma-autorus-a24v-para-auto",
   "name": "Alarma Autorus A24V para Auto - 2 Controles Remotos, Alcance de 100 Metros",
+  "seoTitle": "Alarma Autorus A24V con 2 Controles",
   "category": "alarma-autorus",
   "price": 150,
   "oldPrice": 200,
@@ -5886,6 +5975,7 @@
 {
   "slug": "alarma-rtcar-llave-flip-bluetooth-para-auto",
   "name": "Alarma RTCAR Llave Flip Bluetooth para Auto",
+  "seoTitle": "Alarma RTCAR Llave Flip Bluetooth",
   "category": "alarma-rtcar",
   "price": 120,
   "oldPrice": 160,
@@ -5995,6 +6085,7 @@
 {
   "slug": "antiasalto-cortacorriente-proximidad-para-auto-camioneta",
   "name": "Antiasalto Cortacorriente por Proximidad para Auto y Camioneta - Protección Silenciosa contra Robos",
+  "seoTitle": "Antiasalto Cortacorriente por Proximidad",
   "category": "antiasalto-para-autos",
   "price": 80,
   "oldPrice": 120,
@@ -6059,6 +6150,7 @@
 {
   "slug": "sirena-electronica-kx-100w-microfono-para-auto",
   "name": "Sirena Electrónica KX-100W con Micrófono para Auto - 5 Tonos y Altavoz para Anunciar (115dB)",
+  "seoTitle": "Sirena KX-100W con Micrófono para Auto",
   "category": "sirenas-policiales",
   "price": 60,
   "oldPrice": 100,
@@ -6119,6 +6211,7 @@
 {
   "slug": "sirena-inalambrica-xyal-2131-12-tonos-para-auto",
   "name": "Sirena Inalámbrica XYAL-2131 con 12 Tonos para Auto - Hasta 400W de Potencia",
+  "seoTitle": "Sirena Inalámbrica XYAL-2131 12 Tonos",
   "category": "sirenas-policiales",
   "price": 450,
   "oldPrice": 500,
@@ -6179,6 +6272,7 @@
 {
   "slug": "inmovilizador-rusbeam-rs-8002-por-proximidad-para-auto",
   "name": "Inmovilizador RusBeam RS-8002 por Proximidad para Auto - Bloquea el Motor si te Alejas del Carro",
+  "seoTitle": "Inmovilizador RusBeam RS-8002 Proximidad",
   "category": "inmovilizadores",
   "price": 120,
   "oldPrice": 180,
@@ -6234,7 +6328,8 @@
 {
   "slug": "barra-luz-policial-rojo-azul-30cm-ventosa-80-led",
   "name": "Barra de Luz Policial Rojo y Azul 30 cm con Ventosa - 80 LED",
-  "category": "luces-Policiales",
+  "seoTitle": "Barra de Luz Policial 30 cm 80 LED",
+  "category": "luces-policiales",
   "price": 80,
   "oldPrice": 120,
   "image": [
@@ -6272,7 +6367,8 @@
 {
   "slug": "barra-luz-policial-rojo-azul-50cm-ventosa-interruptor",
   "name": "Barra de Luz Policial Rojo y Azul 50 cm con Ventosas e Interruptor",
-  "category": "luces-Policiales",
+  "seoTitle": "Barra de Luz Policial 50 cm Rojo y Azul",
+  "category": "luces-policiales",
   "price": 110,
   "oldPrice": 150,
   "image": [
@@ -6310,7 +6406,8 @@
 {
   "slug": "mini-barra-led-para-carro-9-led-ventosa",
   "name": "Mini Barra Led para carro de Alta Potencia 9 LED con Ventosa",
-  "category": "luces-Policiales",
+  "seoTitle": "Mini Barra LED 9 LED con Ventosa",
+  "category": "luces-policiales",
   "price": 40,
   "oldPrice": 80,
   "image": [
@@ -6343,7 +6440,8 @@
 {
   "slug": "barra-led-para-auto-luz-flash-safari-12-leds-conexion-cigarrera",
   "name": "Barra Led para Auto Luz Flash Safari 12 LEDs - Conexión Directa a la Cigarrera, Rojo y Azul",
-  "category": "luces-Policiales",
+  "seoTitle": "Barra LED Flash Safari 12 LED Rojo Azul",
+  "category": "luces-policiales",
   "price": 48,
   "oldPrice": 90,
   "image": [
@@ -6403,6 +6501,7 @@
 {
   "slug": "pantalla-7-dvr-2-camaras-inalambricas-hd-1080p",
   "name": "Pantalla LED 7\" con DVR y 2 Cámaras Inalámbricas HD 1080P para Camión",
+  "seoTitle": "Pantalla 7\" DVR y 2 Cámaras para Camión",
   "category": "camaras-de-retroceso-para-camion",
   "price": 380,
   "oldPrice": 420,
@@ -6444,6 +6543,7 @@
 {
   "slug": "camara-retroceso-camion-weyda-ahd-1080p",
   "name": "Cámara de Retroceso para Camión AHD 1080P Weyda - Pantalla 7\"",
+  "seoTitle": "Cámara de Retroceso Camión Weyda 1080P",
   "category": "camaras-de-retroceso-para-camion",
   "price": 280,
   "oldPrice": 320,
@@ -6491,6 +6591,7 @@
 {
   "slug": "sistema-monitoreo-panoramico-360-4-camaras-camion-furgon",
   "name": "Sistema de Monitoreo Panorámico 360° AHD para Camión y Furgón - 4 Cámaras",
+  "seoTitle": "Sistema de Cámaras 360° para Camión",
   "category": "camaras-de-retroceso-para-camion",
   "price": 450,
   "oldPrice": 490,
@@ -6532,6 +6633,7 @@
 {
   "slug": "kit-cierre-centralizado-safari-y70128a",
   "name": "Kit de Cierre Centralizado Safari - Y70128A",
+  "seoTitle": "Cierre Centralizado Safari Y70128A",
   "category": "cierre-centralizado",
   "price": 45,
   "oldPrice": 90,
@@ -6582,6 +6684,7 @@
 {
   "slug": "kit-cierre-centralizado-autorus-premium-atr500",
   "name": "Kit de Cierre Centralizado Autorus Serie Premium - ATR500",
+  "seoTitle": "Cierre Centralizado Autorus ATR500",
   "category": "cierre-centralizado",
   "price": 70,
   "oldPrice": 110,
@@ -6631,6 +6734,7 @@
 {
   "slug": "seguro-pedal-para-carro-safari-freno-embrague",
   "name": "Seguro de Pedal para Carro Safari - Freno y Embrague",
+  "seoTitle": "Seguro de Pedal Safari Freno y Embrague",
   "category": "seguros-timon-pedal",
   "price": 50,
   "oldPrice": 110,
@@ -6683,6 +6787,7 @@
 {
   "slug": "seguro-timon-tipo-t-nucleo-acero-safari",
   "name": "Seguro de Timón Tipo T Núcleo de Acero Safari - Antirrobo para Auto",
+  "seoTitle": "Seguro de Timón Tipo T Safari Antirrobo",
   "category": "seguros-timon-pedal",
   "price": 50,
   "oldPrice": 90,
@@ -6735,6 +6840,7 @@
 {
   "slug": "seguro-timon-extensible-safari-rojo-f50016",
   "name": "Seguro de Timón Extensible Safari Rojo - Traba Volante Antirrobo",
+  "seoTitle": "Seguro de Timón Extensible Safari Rojo",
   "category": "seguros-timon-pedal",
   "price": 40,
   "oldPrice": 80,
@@ -6786,6 +6892,7 @@
 {
   "slug": "baston-seguridad-antirrobo-timon-y-pedal-cq-legend-cq-6084",
   "name": "Bastón de Seguridad Antirrobo Timón y Pedal CQ Legend - CQ-6084",
+  "seoTitle": "Bastón Antirrobo Timón y Pedal CQ-6084",
   "category": "seguros-timon-pedal",
   "price": 45,
   "oldPrice": 100,
@@ -6835,6 +6942,7 @@
 {
   "slug": "seguro-timon-extensible-rojo-jr-bloqueo-volante",
   "name": "Seguro de Timón Extensible Rojo JR - Bloqueo Directo al Volante",
+  "seoTitle": "Seguro de Timón Extensible Rojo JR",
   "category": "seguros-timon-pedal",
   "price": 60,
   "oldPrice": 100,
@@ -6880,6 +6988,7 @@
 {
   "slug": "seguro-antirrobo-timon-y-embrague-barra-ajustable",
   "name": "Seguro Antirrobo para Timón y Embrague - Barra Ajustable con Gancho",
+  "seoTitle": "Seguro Antirrobo Timón y Embrague",
   "category": "seguros-timon-pedal",
   "price": 55,
   "oldPrice": 100,
@@ -6927,6 +7036,7 @@
 {
   "slug": "foco-led-h4-autorus-r10s-tricolor-estrobo-65000lm",
   "name": "Foco LED H4 Autorus R10s Tricolor + Estrobo - 65,000 Lúmenes",
+  "seoTitle": "Foco LED H4 Autorus R10s Tricolor",
   "category": "focos-led-h4-para-auto",
   "price": 230,
   "oldPrice": 270,
@@ -6974,6 +7084,7 @@
 {
   "slug": "foco-led-h7-autorus-r36s-canbus-30000lm",
   "name": "Foco LED H7 Autorus R36s CSP con Sistema CANBUS - 30,000 Lúmenes",
+  "seoTitle": "Foco LED H7 Autorus R36s CANBUS",
   "category": "focos-led-h7-para-auto",
   "price": 120,
   "oldPrice": 160,
@@ -7027,6 +7138,7 @@
 {
   "slug": "foco-led-h4-autorus-r55s-limited-edition-canbus-45000lm",
   "name": "Foco LED H4 Autorus R55s Limited Edition CANBUS - 45,000 Lúmenes",
+  "seoTitle": "Foco LED H4 Autorus R55s CANBUS",
   "category": "focos-led-h4-para-auto",
   "price": 140,
   "oldPrice": 180,
@@ -7076,6 +7188,7 @@
 {
   "slug": "kit-foco-led-h4-iron-kb2-dual-tricolor-12v-24v",
   "name": "Kit Foco LED H4 Iron KB2 Dual Tricolor 12V/24V - 42W 30,000LM",
+  "seoTitle": "Foco LED H4 Iron KB2 Dual Tricolor",
   "category": "focos-led-h4-para-auto",
   "price": 120,
   "oldPrice": 160,
@@ -7126,6 +7239,7 @@
 {
   "slug": "foco-led-h4-enl-mini-csp-3570-40w-30000lm",
   "name": "Foco LED H4 ENL Mini CSP 3570 - 40W 30,000LM",
+  "seoTitle": "Foco LED H4 ENL Mini CSP 3570 40W",
   "category": "focos-led-h4-para-auto",
   "price": 80,
   "oldPrice": 120,
@@ -7175,6 +7289,7 @@
 {
   "slug": "foco-led-h4-enl-en13-alta-potencia-300w-480000lm",
   "name": "Foco LED H4 ENL EN13 Alta Potencia - 300W 480,000LM",
+  "seoTitle": "Foco LED H4 ENL EN13 300W",
   "category": "focos-led-h4-para-auto",
   "price": 230,
   "oldPrice": 270,
@@ -7225,6 +7340,7 @@
 {
   "slug": "foco-led-h4-enl-en55-super-bright-dorado-100w-120000lm",
   "name": "Foco LED H4 ENL EN55 Super Bright Dorado - 100W 120,000LM",
+  "seoTitle": "Foco LED H4 ENL EN55 Super Bright 100W",
   "category": "focos-led-h4-para-auto",
   "price": 160,
   "oldPrice": 200,
@@ -7272,6 +7388,7 @@
 {
   "slug": "foco-led-h4-enl-en80-lupa-proyectora-200w-240000lm",
   "name": "Foco LED H4 ENL EN80 con Lupa Proyectora - 200W 240,000LM",
+  "seoTitle": "Foco LED H4 ENL EN80 con Lupa 200W",
   "category": "focos-led-h4-para-auto",
   "price": 170,
   "oldPrice": 210,
@@ -7318,6 +7435,7 @@
 {
   "slug": "kit-foco-led-h4-iron-dakar-ir100-blanco-45000lm",
   "name": "Kit Foco LED H4 Iron Dakar IR100 Blanco 6500K - 55W 45,000LM",
+  "seoTitle": "Foco LED H4 Iron Dakar IR100 6500K",
   "category": "focos-led-h4-para-auto",
   "price": 160,
   "oldPrice": 200,
@@ -7366,6 +7484,7 @@
 {
   "slug": "foco-led-h4-iron-black-sapphire-canbus-75w-65000lm",
   "name": "Foco LED H4 Iron Black Sapphire CANBUS - 75W 65,000LM",
+  "seoTitle": "Foco LED H4 Iron Black Sapphire CANBUS",
   "category": "focos-led-h4-para-auto",
   "price": 200,
   "oldPrice": 240,
@@ -7414,6 +7533,7 @@
 {
   "slug": "foco-led-h4-osram-cool-blue-cross-6000k-offroad",
   "name": "Foco LED H4 Osram Cool Blue Cross 6000K - Par (Uso Off-Road)",
+  "seoTitle": "Foco LED H4 Osram Cool Blue Cross 6000K",
   "category": "focos-led-h4-para-auto",
   "price": 150,
   "oldPrice": 190,
@@ -7459,6 +7579,7 @@
 {
   "slug": "foco-led-h4-rtcar-r6-canbus-15000lm-100w",
   "name": "Foco LED H4 RTCAR R6 CANBUS - 100W 15,000LM IP68",
+  "seoTitle": "Foco LED H4 RTCAR R6 CANBUS 100W",
   "category": "focos-led-h4-para-auto",
   "price": 220,
   "oldPrice": 260,
@@ -7501,6 +7622,7 @@
 {
   "slug": "foco-led-h4-rtcar-p7-dual-color-canbus-ip68",
   "name": "Foco LED H4 RTCAR P7 Dual Color CANBUS - 80W 12,000LM IP68",
+  "seoTitle": "Foco LED H4 RTCAR P7 Dual Color CANBUS",
   "category": "focos-led-h4-para-auto",
   "price": 170,
   "oldPrice": 210,
@@ -7553,6 +7675,7 @@
 {
   "slug": "lente-proyector-led-h4-prilight-p17-doble-lupa-13000lm",
   "name": "Lente Proyector LED H4 Prilight P17 Doble Lupa - 110W 13,000LM",
+  "seoTitle": "Lente Proyector LED H4 Prilight P17",
   "category": "focos-led-h4-para-auto",
   "price": 150,
   "oldPrice": 190,
@@ -7600,8 +7723,8 @@
 {
   "slug": "faro-auxiliar-led-7-force-autorus-90w-8000lm",
   "name": "Faro Auxiliar LED 7\" Force Autorus 90W 8000LM - 3 Versiones para Camioneta, 4x4 y Camión",
-  "seoTitle": "Faro Auxiliar LED 7\" Force Autorus 90W 8000LM",
-  "category": "Neblineros-para-camionetas",
+  "seoTitle": "Faro Auxiliar LED 7\" Force Autorus 90W",
+  "category": "neblineros-para-camionetas",
   "price": 0,
   "oldPrice": 0,
   "image": [
@@ -7725,8 +7848,8 @@
 {
   "slug": "faro-auxiliar-led-7-autorus-rgb-10000lm",
   "name": "Faro Auxiliar LED 7\" Autorus RGB 10000LM con DRL Multicolor - Blanco o Amarillo",
-  "seoTitle": "Faro Auxiliar LED 7\" Autorus RGB 10000LM",
-  "category": "Neblineros-para-camionetas",
+  "seoTitle": "Faro Auxiliar LED 7\" Autorus RGB DRL",
+  "category": "neblineros-para-camionetas",
   "price": 0,
   "oldPrice": 0,
   "image": [
@@ -7826,8 +7949,8 @@
 {
   "slug": "faro-auxiliar-led-7-autorus-halo-drl-ambar-90w-10000lm",
   "name": "Faro Auxiliar LED 7\" Autorus Halo con DRL Ámbar - 90W 10000LM",
-  "seoTitle": "Faro Auxiliar LED 7\" Autorus Halo 90W 10000LM",
-  "category": "Neblineros-para-camionetas",
+  "seoTitle": "Faro Auxiliar LED 7\" Autorus Halo 90W",
+  "category": "neblineros-para-camionetas",
   "price": 0,
   "oldPrice": 0,
   "image": [
@@ -7887,8 +8010,8 @@
 {
   "slug": "faro-auxiliar-led-5-autorus-halo-drl-ambar-60w-7000lm",
   "name": "Faro Auxiliar LED 5\" Autorus Halo con DRL Ámbar - 60W 7000LM",
-  "seoTitle": "Faro Auxiliar LED 5\" Autorus Halo 60W 7000LM",
-  "category": "Neblineros-para-camionetas",
+  "seoTitle": "Faro Auxiliar LED 5\" Autorus Halo 60W",
+  "category": "neblineros-para-camionetas",
   "price": 0,
   "oldPrice": 0,
   "image": [
@@ -7945,7 +8068,7 @@
 {
   "slug": "sensor-retroceso-autorus-4-sensores-multimedia",
   "name": "Sensor de Retroceso Autorus 4 Sensores Multimedia - Blanco, Gris o Negro",
-  "seoTitle": "Sensor de Retroceso Autorus 4 Sensores Multimedia",
+  "seoTitle": "Sensor de Retroceso Autorus 4 Sensores",
   "category": "sensores-de-retroceso",
   "price": 0,
   "oldPrice": 0,
@@ -8050,7 +8173,7 @@
 {
   "slug": "sensor-retroceso-autorus-8-sensores-multimedia",
   "name": "Sensor de Retroceso Autorus 8 Sensores Multimedia - Delanteros y Traseros",
-  "seoTitle": "Sensor de Retroceso Autorus 8 Sensores Multimedia",
+  "seoTitle": "Sensor de Retroceso Autorus 8 Sensores",
   "category": "sensores-de-retroceso",
   "price": 0,
   "oldPrice": 0,
@@ -8108,7 +8231,7 @@
 {
   "slug": "gps-4g-alsama-para-auto-corte-de-corriente-401cd",
   "name": "GPS 4G Alsama para Auto con Corte de Corriente - Rastreo en Tiempo Real",
-  "seoTitle": "GPS 4G Alsama para Auto con Corte de Motor",
+  "seoTitle": "GPS 4G Alsama para Auto con Corte Motor",
   "category": "gps-para-autos",
   "price": 0,
   "oldPrice": 0,
@@ -8167,7 +8290,7 @@
 {
   "slug": "faro-explorador-led-10-lupas-dual-blanco-amarillo-12v-24v-dj-u1810w",
   "name": "Faro Explorador LED 10 Lupas Dual Blanco y Amarillo 12V/24V - Moto, Auto y Bus",
-  "seoTitle": "Faro Explorador LED 10 Lupas Dual 12V/24V",
+  "seoTitle": "Faro Explorador LED 10 Lupas Dual",
   "category": "faros-led",
   "price": 0,
   "oldPrice": 0,
@@ -8224,7 +8347,7 @@
 {
   "slug": "par-faro-explorador-led-6-lupas-dual-70w-aureola-blanca-ventilador",
   "name": "Par Faro Explorador LED 6 Lupas Dual 70W con Aureola Blanca y Ventilador 12V/24V",
-  "seoTitle": "Par Faro LED 6 Lupas Dual 70W con Ventilador",
+  "seoTitle": "Par Faro LED 6 Lupas Dual 70W",
   "category": "faros-led",
   "price": 0,
   "oldPrice": 0,
@@ -8284,7 +8407,7 @@
 {
   "slug": "par-faro-explorador-led-5-lupas-dual-60w-aureola-blanca-ventilador",
   "name": "Par Faro Explorador LED 5 Lupas Dual 60W con Aureola Blanca y Ventilador 12V/24V",
-  "seoTitle": "Par Faro LED 5 Lupas Dual 60W con Ventilador",
+  "seoTitle": "Par Faro LED 5 Lupas Dual 60W",
   "category": "faros-led",
   "price": 0,
   "oldPrice": 0,
@@ -8346,7 +8469,7 @@
 {
   "slug": "neblinero-led-bi-laser-alta-y-baja-con-base-27066682",
   "name": "Neblinero LED Bi-Láser con Lupa Alta y Baja y Base - Moto, Auto y Camión",
-  "seoTitle": "Neblinero LED Bi-Láser Alta y Baja con Base",
+  "seoTitle": "Neblinero LED Bi-Láser Alta y Baja",
   "category": "faros-led",
   "price": 0,
   "oldPrice": 0,
@@ -8405,7 +8528,7 @@
 {
   "slug": "neblinero-explorador-led-4-lupas-dual-blanco-amarillo-25w-12v-24v",
   "name": "Neblinero Explorador LED 4 Lupas Dual Blanco y Amarillo 25W 12V/24V",
-  "seoTitle": "Neblinero Explorador LED 4 Lupas Dual 25W",
+  "seoTitle": "Neblinero LED 4 Lupas Dual 25W",
   "category": "faros-led",
   "price": 0,
   "oldPrice": 0,
@@ -8469,7 +8592,7 @@
 {
   "slug": "faro-de-trabajo-led-5-lupas-prunuz-75w-dual-blanco-amarillo-jr-mt45c",
   "name": "Faro de Trabajo LED 5 Lupas PRUNUZ 75W Dual Blanco y Amarillo - JR-MT45C-75W",
-  "seoTitle": "Faro de Trabajo LED 5 Lupas PRUNUZ 75W Dual",
+  "seoTitle": "Faro de Trabajo LED PRUNUZ 5 Lupas 75W",
   "category": "faros-led",
   "price": 0,
   "oldPrice": 0,
@@ -8526,7 +8649,7 @@
 {
   "slug": "par-faro-explorador-led-3-lupas-dual-ventilador-40w-12v-24v",
   "name": "Par Faro Explorador LED 3 Lupas Dual Blanco y Amarillo con Ventilador 40W 12V/24V",
-  "seoTitle": "Par Faro Explorador LED 3 Lupas Dual con Ventilador",
+  "seoTitle": "Par Faro LED 3 Lupas Dual 40W",
   "category": "faros-led",
   "price": 0,
   "oldPrice": 0,
@@ -8589,7 +8712,7 @@
 {
   "slug": "faro-explorador-led-cuadrado-6-lupas-prunuz-dual-blanco-amarillo-12v-24v",
   "name": "Faro Explorador LED Cuadrado 6 Lupas PRUNUZ Dual Blanco y Amarillo 12V/24V",
-  "seoTitle": "Faro Explorador LED Cuadrado 6 Lupas PRUNUZ Dual",
+  "seoTitle": "Faro LED Cuadrado 6 Lupas PRUNUZ Dual",
   "category": "faros-led",
   "price": 0,
   "oldPrice": 0,
@@ -8646,7 +8769,7 @@
 {
   "slug": "faro-explorador-led-10-lupas-prunuz-150w-dual-blanco-amarillo-jr-mt46c",
   "name": "Faro Explorador LED 10 Lupas PRUNUZ 150W Dual Blanco y Amarillo 12V/24V - JR-MT46C",
-  "seoTitle": "Faro Explorador LED 10 Lupas PRUNUZ 150W Dual",
+  "seoTitle": "Faro LED 10 Lupas PRUNUZ 150W Dual",
   "category": "faros-led",
     "price": 0,
   "oldPrice": 0,
@@ -8703,7 +8826,7 @@
 {
   "slug": "par-faros-led-8-lupas-dual-alta-blanca-baja-amarilla-200w-10v-80v",
   "name": "Par Faros LED 8 Lupas Dual Alta Blanca y Baja Amarilla 200W 10V-80V",
-  "seoTitle": "Par Faros LED 8 Lupas Dual Alta y Baja 200W",
+  "seoTitle": "Par Faros LED 8 Lupas Dual 200W",
   "category": "faros-led",
       "price": 0,
   "oldPrice": 0,
@@ -8764,7 +8887,7 @@
 {
   "slug": "faro-explorador-led-10-lupas-doble-fila-franja-central-dual-blanco-amarillo",
   "name": "Faro Explorador LED 10 Lupas Doble Fila con Franja Central - Dual Blanco y Amarillo",
-  "seoTitle": "Faro Explorador LED 10 Lupas Doble Fila Dual",
+  "seoTitle": "Faro LED 10 Lupas Doble Fila Dual",
   "category": "faros-led",
         "price": 0,
   "oldPrice": 0,
@@ -8814,7 +8937,7 @@
 {
   "slug": "par-faro-exploradora-led-8-lupas-doble-fila-rgb-bicolor-12v-24v",
   "name": "Par Faro Exploradora LED 8 Lupas Doble Fila con Detalle RGB Bicolor Blanco y Amarillo 12V/24V",
-  "seoTitle": "Par Exploradora LED 8 Lupas Doble Fila RGB Bicolor",
+  "seoTitle": "Par Faro LED 8 Lupas Doble Fila RGB",
   "category": "faros-led",
           "price": 0,
   "oldPrice": 0,
@@ -8876,7 +8999,7 @@
 {
   "slug": "par-explorador-led-naoled-m4d-4-lupas-dual-drl-azul-ojo-de-diablo-12400lm",
   "name": "Par Explorador LED NAOLED M4D 4 Lupas Dual con DRL Azul y Ojo de Diablo - 12400LM",
-  "seoTitle": "Par Explorador LED NAOLED M4D 4 Lupas Dual DRL",
+  "seoTitle": "Par Explorador LED NAOLED M4D 4 Lupas",
   "category": "faros-led",
             "price": 0,
   "oldPrice": 0,
@@ -8937,7 +9060,7 @@
 {
   "slug": "par-neblineros-led-doble-lupa-laser-80w-alta-blanca-baja-amarilla",
   "name": "Par Neblineros LED Doble Lupa Láser 80W - Alta Blanca y Baja Amarilla 9V-30V",
-  "seoTitle": "Par Neblineros LED Doble Lupa 80W Alta y Baja",
+  "seoTitle": "Par Neblineros LED Doble Lupa Láser 80W",
   "category": "faros-led",
               "price": 0,
   "oldPrice": 0,
@@ -9001,7 +9124,7 @@
 {
   "slug": "neblinero-led-laser-triple-lupa-ventilador-dual-blanco-amarillo-ip68",
   "name": "Neblinero LED Láser Triple Lupa con Ventilador Dual Blanco y Amarillo IP68",
-  "seoTitle": "Neblinero LED Láser Triple Lupa con Ventilador IP68",
+  "seoTitle": "Neblinero LED Láser Triple Lupa IP68",
   "category": "faros-led",
                 "price": 0,
   "oldPrice": 0,
@@ -9063,7 +9186,7 @@
 {
   "slug": "mini-faro-auxiliar-led-senlo-x3-matrix-70w-7000lm",
   "name": "Mini Faro Auxiliar LED SENLO X3 Matrix 70W 7000LM - Luz de Cruce Blanca y Carretera Amarilla",
-  "seoTitle": "Mini Faro Auxiliar LED SENLO X3 Matrix 70W",
+  "seoTitle": "Mini Faro LED SENLO X3 Matrix 70W",
   "category": "faros-led",
                 "price": 0,
   "oldPrice": 0,
@@ -9126,7 +9249,7 @@
 {
   "slug": "faro-trabajo-led-cuadrado-42-led-126w-ojo-de-angel-ambar-12v-24v",
   "name": "Faro de Trabajo LED Cuadrado 42 LED 126W con Ojo de Ángel Ámbar - Luz Blanca 12V/24V",
-  "seoTitle": "Faro de Trabajo LED Cuadrado 126W con Ojo de Ángel",
+  "seoTitle": "Faro de Trabajo LED Cuadrado 126W",
   "category": "faros-led",
                 "price": 0,
   "oldPrice": 0,
@@ -9189,7 +9312,7 @@
 {
   "slug": "faro-trabajo-led-cuadrado-16-led-48w-base-pesada-prunuz-jr-28-48w",
   "name": "Faro de Trabajo LED Cuadrado 16 LED 48W Base Pesada PRUNUZ - Luz Blanca 12V/24V",
-  "seoTitle": "Faro de Trabajo LED Cuadrado 16 LED 48W PRUNUZ",
+  "seoTitle": "Faro de Trabajo LED PRUNUZ 16 LED 48W",
   "category": "faros-led",
                 "price": 0,
   "oldPrice": 0,
@@ -9250,7 +9373,7 @@
 {
   "slug": "faro-pirata-led-redondo-4-pulgadas-aro-blanco-reflector-72w-led-40",
   "name": "Faro Pirata LED Redondo 4\" con Aro Blanco y Reflector - 72W 12V/24V (LED-40)",
-  "seoTitle": "Faro Pirata LED Redondo 4\" con Aro Blanco 72W",
+  "seoTitle": "Faro Pirata LED Redondo 4\" 72W",
   "category": "faros-led",
                 "price": 0,
   "oldPrice": 0,
@@ -9312,7 +9435,7 @@
 {
   "slug": "faro-trabajo-led-redondo-14-led-epistar-42w-12v-24v-ip67",
   "name": "Faro de Trabajo LED Redondo 14 LED Epistar 42W 12V/24V IP67 - Auto, Camioneta y Moto",
-  "seoTitle": "Faro de Trabajo LED Redondo 14 LED Epistar 12V/24V",
+  "seoTitle": "Faro de Trabajo LED Redondo 14 LED 42W",
   "category": "faros-led",
                 "price": 0,
   "oldPrice": 0,
@@ -9376,7 +9499,7 @@
 {
   "slug": "autoradio-android-15-ts18-carplay-android-auto-inalambrico-4g-dsp",
   "name": "Autoradio Android 15 TS18 con Pantalla 7\", 9\" o 10\" - CarPlay y Android Auto Inalámbrico, 4G y DSP",
-  "seoTitle": "Autoradio Android 15 TS18 con CarPlay Inalámbrico",
+  "seoTitle": "Autoradio Android 15 TS18 CarPlay 4G",
   "category": "autoradios",
                 "price": 0,
   "oldPrice": 0,
@@ -9496,7 +9619,7 @@
 {
   "slug": "autoradio-android-15-ts10-carplay-android-auto-inalambrico-4g-dsp",
   "name": "Autoradio Android 15 TS10 con Pantalla 9\" o 10\" - CarPlay y Android Auto Inalámbrico, 4G y hasta 8GB+256GB",
-  "seoTitle": "Autoradio Android 15 TS10 con CarPlay y 4G",
+  "seoTitle": "Autoradio Android 15 TS10 CarPlay 4G",
   "category": "autoradios",
                 "price": 0,
   "oldPrice": 0,
@@ -9612,7 +9735,7 @@
 {
   "slug": "autoradio-android-15-t100-carplay-android-auto-inalambrico-2gb-32gb",
   "name": "Autoradio Android 15 T100 con Pantalla QLED 7\", 9\" o 10\" - CarPlay y Android Auto Inalámbrico, 2GB+32GB",
-  "seoTitle": "Autoradio Android 15 T100 con CarPlay Inalámbrico",
+  "seoTitle": "Autoradio Android 15 T100 QLED CarPlay",
   "category": "autoradios",
                 "price": 0,
   "oldPrice": 0,
@@ -9670,7 +9793,7 @@
 {
   "slug": "cobertor-para-moto-stunning-210-grs-funda-protectora",
   "name": "Cobertor para Moto STUNNING 210 Grs - Funda Protectora contra Polvo, Sol y Suciedad",
-  "seoTitle": "Cobertor para Moto STUNNING 210 Grs - Funda",
+  "seoTitle": "Cobertor para Moto STUNNING 210 Grs",
   "category": "cobertores-para-moto",
                 "price": 0,
   "oldPrice": 0,

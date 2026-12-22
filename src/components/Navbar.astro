@@ -5,7 +5,7 @@ import categories from '../data/categories.json';
 import { getCoverImage } from '../utils/product-images.js';
 
 const navLinks = [
-  { href: '/tienda', label: 'Todas las categorías' }
+  { href: '/tienda/', label: 'Todas las categorías' }
 ];
 
 // Antes esto era un array a mano con 10 categorías fijas — ahora se genera
@@ -13,7 +13,7 @@ const navLinks = [
 // actualiza el navbar automáticamente, sin tocar este archivo.
 const categoryOptions = categories.map((cat) => ({
   name: cat.name,
-  href: `/categoria/${cat.slug}`,
+  href: `/categoria/${cat.slug}/`,
 }));
 
 // Índice liviano para el buscador en vivo: solo lo que se necesita para
@@ -32,7 +32,7 @@ const searchIndex = products.map((p) => ({
     <!-- Logo -->
       <!--<a href="/" class="text-[24px] md:text-[30px] font-black italic tracking-[1.5px] text-[#ffffff] uppercase flex-shrink-0">Titulo</a> -->
 
-      <a href="/"><img  src="/home/logo-navbar.webp" alt=""></a>
+      <a href="/"><img  src="/home/logo-navbar.webp" alt="Autoboutique Olga"></a>
       
 
     <!-- Search Bar (Desktop) -->
@@ -341,7 +341,7 @@ const searchIndex = products.map((p) => ({
       container.innerHTML = matches
         .map(
           (p) => `
-            <a href="/tienda/${p.slug}" class="flex items-center gap-3 px-4 py-3 hover:bg-[#f5f5f5] transition-colors border-b border-[#f0f0f0] last:border-b-0">
+            <a href="/tienda/${p.slug}/" class="flex items-center gap-3 px-4 py-3 hover:bg-[#f5f5f5] transition-colors border-b border-[#f0f0f0] last:border-b-0">
               <img src="${p.image}" alt="${p.name}" class="w-12 h-12 object-contain rounded-md bg-[#fafafa] flex-shrink-0" />
               <div class="flex-1 min-w-0">
                 <p class="text-[13px] font-semibold text-[#1f1f1f] truncate">${p.name}</p>

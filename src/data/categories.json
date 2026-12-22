@@ -1,7 +1,7 @@
 [
   { "slug": "parlantes", "name": "Parlantes para auto"},
   { "slug": "componentes", "name": "Componentes para Carro"},
-  { "slug": "medios", "name": "Medios"},
+  { "slug": "parlantes-medios", "name": "Medios"},
   { "slug": "tweeters", "name": "Tweeters para Carro"},
   { "slug": "subwoofers", "name": "Subwoofers para Carro"},
   { "slug": "subwoofers-amplificados", "name": "Subwoofers Amplificados para Carro"},
@@ -21,7 +21,7 @@
   "includes": ["alarma-autorus", "alarma-genius", "alarma-quality", "alarma-sgf", "alarma-rtcar"]
 },
   { "slug": "antiasalto-para-autos", "name": "Antiasalto para Autos"},
-  { "slug": "luces-Policiales", "name": "Luces Policiales"},
+  { "slug": "luces-policiales", "name": "Luces Policiales"},
   { "slug": "camaras-de-retroceso-para-camion", "name": "Cámaras de Retroceso para Camión"},
   { "slug": "cierre-centralizado", "name": "Cierre Centralizado"},
   { "slug": "seguros-timon-pedal", "name": "Seguros de Timón y Pedal para Auto"},
@@ -29,7 +29,7 @@
   { "slug": "sirenas-policiales", "name": "Sirenas policiales"},
   { "slug": "focos-led-h4-para-auto", "name": "Focos LED H4 para Autos"},
   { "slug": "focos-led-h7-para-auto", "name": "Focos LED H7 para Autos"},
-  { "slug": "Neblineros-para-camionetas", "name": "Neblineros para Camionetas"},
+  { "slug": "neblineros-para-camionetas", "name": "Neblineros para Camionetas"},
   { "slug": "sensores-de-retroceso", "name": "Sensores de Retroceso para Auto"},
   { "slug": "gps-para-autos", "name": "GPS para Autos"},
   { "slug": "faros-led", "name": "Faros LED para Autos"},
